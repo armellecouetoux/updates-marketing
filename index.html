@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Veille Branding &amp; Marketing — 21 décembre 2026</title>
+<title>Veille Branding &amp; Marketing — 23 décembre 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -54,107 +54,22 @@ h1.title .accent-underline{border-bottom:3px solid var(--accent); padding-bottom
 .lang-toggle-sep{opacity:.4;}
 
 main{padding:40px 0 20px;}
-.controls{display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; margin-bottom:36px; position:sticky; top:0; background:var(--bg); z-index:50; padding:14px 0; border-bottom:1px solid var(--panel-line);}
-.chips{display:flex; flex-wrap:wrap; gap:8px;}
-.chip{font-family:var(--font); font-weight:600; font-size:12.5px; letter-spacing:.02em; background:var(--panel); color:var(--ink); border:1px solid var(--panel-line); border-radius:999px; padding:8px 16px; cursor:pointer; transition:all .15s ease; white-space:nowrap;}
-.chip:hover{border-color:var(--accent); transform:translateY(-1px);}
-.chip.active{background:var(--dark); color:#F3EDE2; border-color:var(--dark);}
-.search-wrap{flex:0 1 320px; min-width:220px;}
-#search-input{width:100%; font-family:var(--font); font-size:13.5px; padding:10px 16px; border:1px solid var(--panel-line); border-radius:999px; background:var(--panel); color:var(--ink);}
-#search-input:focus{outline:2px solid var(--accent); outline-offset:1px;}
-
 .section-title{font-family:var(--font); font-weight:800; font-size:23px; color:var(--ink); margin:0 0 22px; display:flex; align-items:center; gap:10px;}
 .section-emoji{font-size:22px;}
-.section-intro{font-size:14px; color:var(--ink-soft); margin:-12px 0 22px; max-width:680px;}
-.top5-section{margin-bottom:56px;}
-.top5-title{font-size:27px;}
-.top5-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:22px;}
 
-.theme-section{margin-bottom:52px; scroll-margin-top:90px;}
-.card-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:20px;}
+.edition-note{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:30px 32px; margin-bottom:40px; font-size:14.5px; color:var(--ink); line-height:1.7;}
+.edition-note p{margin:0 0 16px;}
+.edition-note p:last-child{margin-bottom:0;}
+.edition-note ul{margin:0 0 16px; padding-left:20px;}
+.edition-note li{margin-bottom:10px;}
+.edition-note .note-label{font-family:var(--font); font-weight:800; font-size:12px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:14px;}
+.edition-note .note-sources{font-size:13px; color:var(--ink-soft);}
 
-.card{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); overflow:hidden; cursor:pointer; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; display:flex; flex-direction:column; box-shadow:0 1px 2px rgba(43,38,33,.04);}
-.card:hover{transform:translateY(-4px); box-shadow:0 10px 24px rgba(43,38,33,.10); border-color:var(--accent);}
-.card:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
-.card-media{position:relative; aspect-ratio:5/3; overflow:hidden; background:var(--dark);}
-.card-media img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s ease;}
-.card:hover .card-media img{transform:scale(1.05);}
-.card-media .fallback-icon{display:none; width:100%; height:100%; align-items:center; justify-content:center; color:var(--accent-soft); background:linear-gradient(135deg,#3A332B,#2B2621);}
-.card-media.media-fallback .fallback-icon{display:flex;}
-.card-media.media-fallback img{display:none;}
-.card-media .badge{position:absolute; top:12px; left:12px; background:rgba(251,248,242,.94); color:var(--ink); font-family:var(--font); font-weight:700; font-size:11px; letter-spacing:.03em; padding:6px 12px; border-radius:999px; display:flex; align-items:center; gap:5px;}
-.card-body{padding:20px 20px 16px; display:flex; flex-direction:column; gap:10px; flex:1;}
-.card-title-row{display:flex; align-items:baseline; justify-content:space-between; gap:10px;}
-.card-title{font-family:var(--font); font-weight:700; font-size:18px; line-height:1.28; color:var(--ink); margin:0;}
-.read-tag{font-family:var(--font); font-weight:600; font-size:11px; color:var(--ink-soft); white-space:nowrap;}
-.card-fact{font-size:14px; color:var(--ink); margin:0; line-height:1.55;}
-.card-more{max-height:0; opacity:0; overflow:hidden; transition:max-height .4s ease, opacity .3s ease, margin .4s ease;}
-.card.expanded .card-more{max-height:1400px; opacity:1; margin-top:4px;}
-.card-label{font-family:var(--font); font-weight:700; font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); margin:12px 0 4px;}
-.card-why, .card-action{font-size:13.5px; color:var(--ink); margin:0 0 4px; line-height:1.5;}
-.card-source{font-size:12.5px; color:var(--ink-soft); margin:10px 0 0;}
-.card-source a{color:var(--ink); font-weight:600; text-decoration:none; border-bottom:1px solid var(--panel-line);}
-.card-source a:hover{border-color:var(--accent);}
-.card-btn-row{margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:8px;}
-.card-toggle{background:none; border:none; cursor:pointer; font-family:var(--font); font-weight:600; font-size:12px; color:var(--ink-soft); padding:6px 0; display:flex; align-items:center; gap:4px;}
-.chevron{transition:transform .25s ease; display:inline-block;}
-.card.expanded .chevron{transform:rotate(180deg);}
-.card.expanded .card-toggle{color:var(--accent);}
-.card-social-toggle{background:none; border:1px solid var(--panel-line); border-radius:999px; cursor:pointer; font-family:var(--font); font-weight:600; font-size:11.5px; color:var(--ink-soft); padding:6px 12px; transition:border-color .15s ease, color .15s ease;}
-.card-social-toggle:hover{border-color:var(--accent); color:var(--accent);}
-.card-btn-actions{display:flex; align-items:center; gap:8px;}
-
-.social-pack{margin-top:10px; border-top:1px dashed var(--panel-line); padding-top:10px;}
-.social-pack-inner{background:var(--bg); border:1px solid var(--panel-line); border-radius:12px; padding:14px 16px;}
-.social-row{font-size:12.5px; color:var(--ink); margin:0 0 8px; line-height:1.5;}
-.social-row strong{color:var(--accent); display:block; font-size:11px; letter-spacing:.04em; text-transform:uppercase; margin-bottom:2px;}
-.social-copy-btn{font-family:var(--font); font-weight:700; font-size:12px; color:var(--ink); background:var(--accent-soft); border:none; border-radius:999px; padding:8px 16px; cursor:pointer; margin-top:4px; transition:background .15s ease;}
-.social-copy-btn:hover{background:#e9d9c4;}
-.social-copy-btn.copied{background:var(--accent); color:#fff;}
-
-.top5-hero{position:relative;}
-.top5-hero .card-media{aspect-ratio:16/10;}
-.top5-hero::before{content:"★"; position:absolute; top:14px; right:14px; z-index:2; background:var(--dark); color:#F3EDE2; width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:13px;}
-.top5-hero .card-title{font-size:19px;}
-
-.no-results{text-align:center; color:var(--ink-soft); font-family:var(--font); font-weight:600; padding:40px 0; font-size:15px;}
-.card[hidden]{display:none;}
-
-/* Carrousel */
-.carousel-section{margin-bottom:56px;}
-.carousel{position:relative; border-radius:var(--radius); overflow:hidden; background:linear-gradient(135deg, #d8cbb6 0%, #cbb99e 100%); outline:none;}
-.carousel-track{display:flex; transition:transform .5s cubic-bezier(.65,0,.35,1);}
-.carousel-slide{flex:0 0 100%; display:flex; align-items:flex-end; min-height:340px; position:relative; padding:32px;}
-.carousel-slide-media{position:absolute; inset:0; z-index:0;}
-.carousel-slide-media img{width:100%; height:100%; object-fit:cover; display:block; opacity:.55;}
-.carousel-slide-media::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(43,38,33,.82) 0%, rgba(43,38,33,.25) 60%, rgba(43,38,33,.15) 100%);}
-.carousel-slide-media.media-fallback img{display:none;}
-.carousel-slide-content{position:relative; z-index:1; max-width:640px; color:#F3EDE2;}
-.carousel-badge{display:inline-block; font-family:var(--font); font-weight:700; font-size:11px; letter-spacing:.03em; background:rgba(243,237,226,.16); border:1px solid rgba(243,237,226,.35); border-radius:999px; padding:6px 14px; margin-bottom:14px;}
-.carousel-slide-content h3{font-family:var(--font); font-weight:800; font-size:clamp(19px,2.6vw,25px); line-height:1.25; margin:0 0 10px; color:#F3EDE2;}
-.carousel-slide-content p{font-size:14px; color:#E4D9C8; margin:0; max-width:520px;}
-.carousel-arrow{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:40px; height:40px; border-radius:50%; border:1px solid rgba(243,237,226,.4); background:rgba(43,38,33,.55); color:#F3EDE2; font-size:17px; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:background .15s ease;}
-.carousel-arrow:hover{background:var(--accent);}
-.carousel-arrow.prev{left:16px;}
-.carousel-arrow.next{right:16px;}
-.carousel-dots{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; padding:16px 10px 4px; position:relative; z-index:1; max-height:44px; overflow-y:auto;}
-.carousel-dot{width:8px; height:8px; border-radius:50%; background:rgba(43,38,33,.25); border:none; cursor:pointer; padding:0;}
-.carousel-dot.active{background:var(--accent); width:20px; border-radius:6px; transition:width .2s ease;}
-@media (max-width:640px){ .carousel-slide{min-height:280px; padding:22px;} .carousel-arrow{width:34px; height:34px; font-size:14px;} }
-
-.quicklinks{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:24px 26px; margin-bottom:20px;}
-.quicklinks ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;}
-.quicklink-item{font-size:13.5px; color:var(--ink); border-bottom:1px dashed var(--panel-line); padding-bottom:9px;}
-.quicklink-item:last-child{border-bottom:none; padding-bottom:0;}
-.quicklink-title{font-weight:700;}
-.quicklink-source{color:var(--ink-soft);}
-.quicklinks a{color:var(--accent); font-weight:700; text-decoration:none;}
-
-.edition-note{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:20px 24px; margin-bottom:40px; font-size:13.5px; color:var(--ink-soft); line-height:1.6;}
+.quiet-badge{display:inline-flex; align-items:center; gap:8px; background:var(--dark); color:#F3EDE2; font-family:var(--font); font-weight:700; font-size:12.5px; letter-spacing:.03em; border-radius:999px; padding:8px 18px; margin-bottom:22px;}
 
 footer{margin-top:40px; padding:28px 0 50px; border-top:1px solid var(--panel-line); color:var(--ink-soft); font-size:13px;}
 
-@media (max-width:640px){ header.masthead{padding:40px 0 36px;} .controls{position:static;} .stats-row{gap:24px;} }
+@media (max-width:640px){ header.masthead{padding:40px 0 36px;} .stats-row{gap:24px;} .edition-note{padding:24px 22px;} }
 
 .i18n-es{display:none;}
 body.lang-es .i18n-fr{display:none;}
@@ -168,10 +83,6 @@ body.lang-es .i18n-es.block{display:block;}
 .chip{transition:background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;}
 .quicklinks a, .archive-arrow{background-image:linear-gradient(currentColor, currentColor); background-repeat:no-repeat; background-position:left 100%; background-size:0 1px; transition:background-size .2s ease;}
 .quicklinks a:hover, .archive-arrow:hover{background-size:100% 1px;}
-.carousel-dot{transition:background-color .15s ease, transform .15s ease, width .2s ease;}
-.carousel-dot:hover, .carousel-dot:focus-visible{transform:scale(1.3);}
-.carousel-arrow{transition:background-color .15s ease, transform .15s ease;}
-.carousel-arrow:hover, .carousel-arrow:focus-visible{transform:translateY(-50%) scale(1.08);}
 .newsletter-cta, .archive-cta{transition:transform .15s ease, background-color .15s ease, border-color .15s ease;}
 header.masthead, main{transition:opacity .15s ease;}
 body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
@@ -180,7 +91,7 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
   .reveal-init.reveal-in{opacity:1; transform:translateY(0);}
 }
 @media (prefers-reduced-motion: reduce){
-  .controls, .card, .chip, .quicklinks a, .archive-arrow, .carousel-dot, .carousel-arrow, header.masthead, main{transition:none !important;}
+  .controls, .card, .chip, .quicklinks a, .archive-arrow, header.masthead, main{transition:none !important;}
 }
 
 </style>
@@ -198,126 +109,40 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
         <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma"><span class="lang-toggle-fr active">&#x1F1EB;&#x1F1F7; FR</span><span class="lang-toggle-sep">&middot;</span><span class="lang-toggle-es">&#x1F1EA;&#x1F1F8; ES</span></button>
       </div>
     </div>
-    <h1 class="title"><span><span class="i18n-fr">La pub dop&eacute;e &agrave; l'IA doit d&eacute;sormais se d&eacute;noncer elle-m&ecirc;me</span><span class="i18n-es">La publicidad potenciada por IA ya debe delatarse a s&iacute; misma</span></span></h1>
-    <p class="subline"><span><span class="i18n-fr">19 – 21 décembre 2026 — 1 actu retenue après plus de 55 recherches ciblées sur les 8 thématiques&nbsp;: un week-end particulièrement calme pour la presse spécialisée, mais une nouvelle loi américaine fait enfin bouger la ligne sur la publicité générée ou retouchée par IA.</span><span class="i18n-es">19 – 21 de diciembre de 2026 — 1 noticia seleccionada tras más de 55 búsquedas dirigidas a las 8 temáticas: un fin de semana especialmente tranquilo para la prensa especializada, pero una nueva ley estadounidense por fin mueve la línea sobre la publicidad generada o retocada por IA.</span></span></p>
-    <p style="position:relative; margin:20px 0 0;"><a class="newsletter-cta" href="newsletter/veille-2026-12-21.html"><span><span class="i18n-fr">&#128231; Voir la newsletter de cette &eacute;dition &#8594;</span><span class="i18n-es">&#128231; Ver la newsletter de esta edici&oacute;n &#8594;</span></span></a></p>
+    <h1 class="title"><span><span class="i18n-fr">Trêve des confiseurs&nbsp;: zéro actu passe le filtre de date</span><span class="i18n-es">Tregua navideña: ninguna noticia supera el filtro de fechas</span></span></h1>
+    <p class="subline"><span><span class="i18n-fr">21 – 23 décembre 2026 — plus de 150 recherches ciblées sur les 8 thématiques n'ont fait remonter aucune actu dont la date de publication soit vérifiable dans cette fenêtre&nbsp;: la presse spécialisée tourne au ralenti entre le week-end et la veille de Noël.</span><span class="i18n-es">21 – 23 de diciembre de 2026 — más de 150 búsquedas dirigidas a las 8 temáticas no hicieron emerger ninguna noticia con fecha de publicación verificable en esta ventana: la prensa especializada funciona al ralentí entre el fin de semana y la víspera de Navidad.</span></span></p>
+    <p style="position:relative; margin:20px 0 0;"><a class="newsletter-cta" href="newsletter/veille-2026-12-23.html"><span><span class="i18n-fr">&#128231; Voir la newsletter de cette &eacute;dition &#8594;</span><span class="i18n-es">&#128231; Ver la newsletter de esta edici&oacute;n &#8594;</span></span></a></p>
     <div class="stats-row">
-<div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label"><span><span class="i18n-fr">actu valid&eacute;e</span><span class="i18n-es">noticia validada</span></span></span></div>
-<div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label"><span><span class="i18n-fr">source cit&eacute;e</span><span class="i18n-es">fuente citada</span></span></span></div>
-<div class="stat"><span class="stat-num" data-target="56">0</span><span class="stat-label"><span><span class="i18n-fr">requ&ecirc;tes de recherche</span><span class="i18n-es">b&uacute;squedas realizadas</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="0">0</span><span class="stat-label"><span><span class="i18n-fr">actu valid&eacute;e</span><span class="i18n-es">noticia validada</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="150">0</span><span class="stat-label"><span><span class="i18n-fr">requ&ecirc;tes de recherche</span><span class="i18n-es">b&uacute;squedas realizadas</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label"><span><span class="i18n-fr">th&eacute;matiques pass&eacute;es au crible</span><span class="i18n-es">tem&aacute;ticas examinadas</span></span></span></div>
     </div>
   </div>
 </header>
 <main class="wrap">
 
-  <div class="controls">
-    <div class="chips" id="chips">
-      <button class="chip active" data-filter="all" type="button"><span><span class="i18n-fr">Tout</span><span class="i18n-es">Todo</span></span></button><button class="chip" data-filter="tech" type="button">&#128187; <span><span class="i18n-fr">Tech</span><span class="i18n-es">Tecnolog&iacute;a</span></span></button>
-    </div>
-    <div class="search-wrap">
-      <input type="search" id="search-input" placeholder="Rechercher un mot-cl&eacute; (marque, th&egrave;me&hellip;)" aria-label="Rechercher">
-    </div>
-  </div>
+  <section>
+    <span class="quiet-badge reveal-init">&#10052;&#65039; <span><span class="i18n-fr">Édition blanche &mdash; par rigueur, pas par manque d'effort</span><span class="i18n-es">Edición en blanco &mdash; por rigor, no por falta de esfuerzo</span></span></span>
 
-  <div class="edition-note">
-    <span><span class="i18n-fr">Édition stricte sur les dates&nbsp;: plus de 55 requêtes sur les 8 thématiques (Espagne, Europe, tendances mondiales) n'ont fait remonter, dans la fenêtre du 19 au 21 décembre 2026, qu'une seule actu réellement datée et vérifiée. Plusieurs pistes sérieuses ont été écartées faute de tomber dans cette fenêtre&nbsp;: l'ouverture du « Km 0 de la Navidad » de Movistar à Madrid et le lancement de ChatGPT for Marketing par OpenAI (toutes deux datées du 16 décembre), ou le nouveau service de référencement IA d'Ecer.com pour les exportateurs chinois (autour du 15 décembre). GAMERGY Madrid, qui se clôturait le 20 décembre à IFEMA, avait déjà été couverte en détail dans l'édition précédente. Aucune actu vérifiée n'a été trouvée cette fois pour les thématiques Marketing, Branding, Événements, Expériences B2B, Expériences B2C, Pop-up stores et Idées d'activation&nbsp;: cette fenêtre tombe sur un samedi et un dimanche, traditionnellement très calmes pour la presse spécialisée marketing, la matinée du lundi 21 n'ayant encore livré que peu de publications au moment de la recherche.</span><span class="i18n-es">Edición estricta con las fechas: más de 55 búsquedas sobre las 8 temáticas (España, Europa, tendencias globales) solo hicieron emerger, dentro de la ventana del 19 al 21 de diciembre de 2026, una única noticia realmente fechada y verificada. Varias pistas serias quedaron descartadas por no caer dentro de esta ventana: la apertura del «Km 0 de la Navidad» de Movistar en Madrid y el lanzamiento de ChatGPT for Marketing de OpenAI (ambas fechadas el 18 de diciembre), o el nuevo servicio de posicionamiento con IA de Ecer.com para exportadores chinos (en torno al 15 de diciembre). GAMERGY Madrid, que cerraba el 20 de diciembre en IFEMA, ya se cubrió en detalle en la edición anterior. Esta vez no se encontró ninguna noticia verificada para las temáticas Marketing, Branding, Eventos, Experiencias B2B, Experiencias B2C, Tiendas pop-up e Ideas de activación: esta ventana cae en sábado y domingo, tradicionalmente muy tranquilos para la prensa especializada en marketing, y la mañana del lunes 21 apenas había dado publicaciones en el momento de la búsqueda.</span></span>
-  </div>
+    <div class="edition-note reveal-init">
+      <span class="note-label"><span><span class="i18n-fr">Pourquoi cette édition est vide</span><span class="i18n-es">Por qué esta edición está vacía</span></span></span>
+      <p><span><span class="i18n-fr">Cinq agents de recherche et plus de 150 requêtes ciblées ont couvert les 8 thématiques (marketing, branding, tech, événements, expériences B2B et B2C, pop-up stores, idées d'activation) en croisant presse espagnole (MarketingDirecto, IPMARK, Control Publicidad, ReasonWhy, PuroMarketing), européenne et internationale (The Drum, Marketing Dive, Martech.org, Campaign, Agile Brand Guide, BizBash). Résultat&nbsp;: aucune actu n'a passé le filtre de date strict — une publication vérifiable entre le 21 et le 23 décembre 2026.</span><span class="i18n-es">Cinco agentes de búsqueda y más de 150 consultas dirigidas cubrieron las 8 temáticas (marketing, branding, tecnología, eventos, experiencias B2B y B2C, tiendas pop-up, ideas de activación) cruzando prensa española (MarketingDirecto, IPMARK, Control Publicidad, ReasonWhy, PuroMarketing), europea e internacional (The Drum, Marketing Dive, Martech.org, Campaign, Agile Brand Guide, BizBash). Resultado: ninguna noticia superó el filtro estricto de fechas — una publicación verificable entre el 21 y el 23 de diciembre de 2026.</span></span></p>
 
-  <section class="top5-section">
-    <h2 class="section-title top5-title"><span class="section-emoji">&#127942;</span><span><span class="i18n-fr">Top 1 &agrave; retenir</span><span class="i18n-es">Top 1 para recordar</span></span></h2>
-    <div class="top5-grid">
-<article class="card top5-hero" data-theme="tech" data-search="pennsylvania artificial intelligence deceptive advertising act sb 806 ia publicidad etiquetado deepfake" tabindex="0" role="button" aria-expanded="false" id="card-top1-tech-0">
-<div class="card-media"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-media').classList.add('media-fallback')"><div class="fallback-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><path d="M8 13l2.5-3 2 2.5L16 9"/></svg></div><span class="badge"><span><span class="i18n-fr">Tech</span><span class="i18n-es">Tecnolog&iacute;a</span></span> <span class="badge-emoji">&#128187;</span></span></div>
-  <div class="card-body">
-    <div class="card-title-row">
-      <h3 class="card-title"><span><span class="i18n-fr">La Pennsylvanie impose l'étiquette obligatoire sur les pubs trafiquées par l'IA</span><span class="i18n-es">Pensilvania obliga a etiquetar la publicidad retocada por IA</span></span></h3>
-      <span class="read-tag">4 min</span>
-    </div>
-    <p class="card-fact"><span><span class="i18n-fr">Depuis aujourd'hui 21 décembre, la loi «&nbsp;Artificial Intelligence Deceptive Advertising Act&nbsp;» (SB 806) de l'État américain de Pennsylvanie est entrée en vigueur, 60 jours après sa signature par le gouverneur Josh Shapiro le 22 octobre. Elle impose un étiquetage clair, visible dès la première apparition et quasi impossible à retirer, pour toute publicité dont un visuel, une voix ou un avatar généré ou modifié par IA crée une fausse perception sur la nature, l'origine ou l'authenticité du produit ou service vendu. Les amendes civiles peuvent atteindre 3&nbsp;000 dollars par infraction, sans que l'intention de tromper ait besoin d'être prouvée.</span><span class="i18n-es">Desde hoy 21 de diciembre entra en vigor en Pensilvania la «Artificial Intelligence Deceptive Advertising Act» (SB 806), 60 días después de que el gobernador Josh Shapiro la firmara el 22 de octubre. La norma exige un etiquetado claro, visible desde la primera aparición y prácticamente imposible de retirar, en cualquier anuncio cuyo contenido visual, de voz o un avatar generado o alterado por IA cree una falsa percepción sobre la naturaleza, el origen o la autenticidad del producto o servicio anunciado. Las multas civiles pueden llegar a 3.000 dólares por infracción, sin necesidad de probar intención de engañar.</span></span></p>
-    <div class="card-more">
-      <p class="card-label"><span><span class="i18n-fr">Pourquoi ça compte</span><span class="i18n-es">Por qué importa</span></span></p>
-      <p class="card-why"><span><span class="i18n-fr">C'est la première loi étatique américaine à cibler spécifiquement la pub «&nbsp;deceptive by AI&nbsp;» plutôt que la publicité trompeuse en général — et elle supprime la clause d'intention qui figurait dans les premières versions du texte&nbsp;: une simple erreur de production suffit désormais à déclencher une sanction. L'Union européenne avance dans la même direction avec l'article 50 de l'AI Act, dont les obligations de transparence sur les contenus synthétiques sont déjà en vigueur depuis août 2026&nbsp;: la question n'est plus «&nbsp;si&nbsp;» mais «&nbsp;où et quand&nbsp;» ce type de règle va s'appliquer aux marques qui travaillent avec des visuels ou voix IA.</span><span class="i18n-es">Es la primera ley estatal estadounidense que apunta específicamente a la publicidad «deceptive by AI» en lugar de a la publicidad engañosa en general — y elimina la cláusula de intencionalidad que tenían los primeros borradores: un simple descuido de producción ya basta para activar una sanción. La Unión Europea avanza en la misma dirección con el artículo 50 del AI Act, cuyas obligaciones de transparencia sobre contenido sintético llevan en vigor desde agosto de 2026: la pregunta ya no es «si» sino «dónde y cuándo» este tipo de norma alcanzará a las marcas que trabajan con imágenes o voces generadas por IA.</span></span></p>
-      <p class="card-label"><span><span class="i18n-fr">Action concrète</span><span class="i18n-es">Acción concreta</span></span></p>
-      <p class="card-action">&#128161; <span><span class="i18n-fr">Pour toute campagne utilisant un visuel, une voix ou un avatar généré ou retouché par IA — même hors des États-Unis — intégrer dès le brief une checklist de disclosure (mention visible, affichée dès la première exposition, difficile à masquer)&nbsp;: c'est un service facile à valoriser auprès des clients qui commencent à utiliser l'IA générative sans connaître ces zones grises légales.</span><span class="i18n-es">Para cualquier campaña que use una imagen, voz o avatar generado o retocado por IA —incluso fuera de Estados Unidos— incorporar desde el brief una checklist de disclosure (mención visible, mostrada desde la primera exposición, difícil de ocultar): es un servicio fácil de poner en valor ante clientes que empiezan a usar IA generativa sin conocer estas zonas grises legales.</span></span></p>
-      <p class="card-source"><span><span class="i18n-fr">Source :</span><span class="i18n-es">Fuente:</span></span> <a href="https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/pennsylvania-enacts-an-ai-ad-disclosure-law-what-companies-need-to-know-before-december-21" target="_blank" rel="noopener noreferrer">Kelley Drye — Ad Law Access &#8599;</a></p>
-<div class="social-pack" hidden>
-  <div class="social-pack-inner">
-    <p class="social-row"><strong>Titular</strong><br>Pensilvania ya multa con 3.000 dólares los anuncios que la IA hizo parecer reales</p><p class="social-row"><strong>Descripción</strong><br>Desde el 21 de diciembre, la Artificial Intelligence Deceptive Advertising Act obliga en Pensilvania a etiquetar con claridad cualquier anuncio cuyo contenido generado o alterado por IA engañe sobre la naturaleza, origen o autenticidad de lo que se vende. No hace falta demostrar intención de engañar: basta con el efecto. Las multas civiles llegan a 3.000 dólares por infracción.</p><p class="social-row"><strong>Why it matters?</strong><br>Why it matters: es la primera ley estatal en EE.UU. que habla el idioma específico del engaño por IA, no de la publicidad engañosa genérica. ¿Cuántas marcas que ya usan avatares o voces IA en sus anuncios saben que la etiqueta ya no es opcional en algunos mercados?</p><p class="social-row"><strong>CC take</strong><br>CC TAKE: The deepfake disclaimer just became a line item in the production budget, not a nice-to-have.</p><p class="social-row"><strong>Copy out + CTA</strong><br>Mientras la UE ya exige transparencia sobre contenido sintético desde agosto, Pensilvania acaba de sumar su propia etiqueta con multa incluida. Si tu marca ya usa voces o rostros generados por IA en algún anuncio, ¿tienes ya pensado cómo y dónde pondrías esa etiqueta?</p><p class="social-row"><strong>Consejo muy Armi</strong><br>Consejo muy Armi: cuando reviso un storyboard con IA generativa, ahora añado una pregunta fija a mi checklist de producción: "¿esto podría parecer real a alguien que no sabe que es IA?". Si la respuesta es sí, lo cuento como coste de etiquetado, no como extra.</p>
-    <button class="social-copy-btn" type="button" data-pack="Titular\nPensilvania ya multa con 3.000 dólares los anuncios que la IA hizo parecer reales\nDescripción\nDesde el 21 de diciembre, la Artificial Intelligence Deceptive Advertising Act obliga en Pensilvania a etiquetar con claridad cualquier anuncio cuyo contenido generado o alterado por IA engañe sobre la naturaleza, origen o autenticidad de lo que se vende. No hace falta demostrar intención de engañar: basta con el efecto. Las multas civiles llegan a 3.000 dólares por infracción.\nWhy it matters?\nWhy it matters: es la primera ley estatal en EE.UU. que habla el idioma específico del engaño por IA, no de la publicidad engañosa genérica. ¿Cuántas marcas que ya usan avatares o voces IA en sus anuncios saben que la etiqueta ya no es opcional en algunos mercados?\nCC take\nCC TAKE: The deepfake disclaimer just became a line item in the production budget, not a nice-to-have.\nCopy out + CTA\nMientras la UE ya exige transparencia sobre contenido sintético desde agosto, Pensilvania acaba de sumar su propia etiqueta con multa incluida. Si tu marca ya usa voces o rostros generados por IA en algún anuncio, ¿tienes ya pensado cómo y dónde pondrías esa etiqueta?\nConsejo muy Armi\nConsejo muy Armi: cuando reviso un storyboard con IA generativa, ahora añado una pregunta fija a mi checklist de producción: \"¿esto podría parecer real a alguien que no sabe que es IA?\". Si la respuesta es sí, lo cuento como coste de etiquetado, no como extra.">&#128203; <span><span class="i18n-fr">Copier</span><span class="i18n-es">Copiar</span></span></button>
-  </div>
-</div>
-    </div>
-    <div class="card-btn-row">
-      <button class="card-toggle" type="button" aria-hidden="true"><span class="card-toggle-label"><span><span class="i18n-fr">Voir plus</span><span class="i18n-es">Ver más</span></span></span> <span class="chevron">&#9662;</span></button>
-      <div class="card-btn-actions">
-        <button class="card-social-toggle" type="button"><span><span class="i18n-fr">&#128241; Copy réseaux</span><span class="i18n-es">&#128241; Copy redes</span></span></button>
-      </div>
-    </div>
-  </div>
-</article>
+      <p><span><span class="i18n-fr">Plusieurs pistes sérieuses ont été explorées puis écartées&nbsp;:</span><span class="i18n-es">Se exploraron y descartaron varias pistas serias:</span></span></p>
+      <ul>
+        <li><span><span class="i18n-fr">un récapitulatif martech.org daté «&nbsp;Dec. 21&nbsp;» s'est révélé, après vérification du contenu (mentions de PaLM-2 et du Nouvel An lunaire), dater en réalité de 2023 — un piège de référencement à ne pas répéter&nbsp;;</span><span class="i18n-es">un resumen de martech.org fechado «Dec. 21» resultó ser, tras revisar su contenido (menciones a PaLM-2 y al Año Nuevo lunar), en realidad de 2023 — una trampa de indexación que conviene no repetir;</span></span></li>
+        <li><span><span class="i18n-fr">un supposé partenariat Netflix × Stella Artois autour du final de «&nbsp;Emily in Paris&nbsp;» (24 décembre) ne correspond à aucune annonce officielle&nbsp;: le vrai partenariat Stella Artois × Netflix concerne la saison 2 de «&nbsp;The Gentlemen&nbsp;», lancée en septembre 2026&nbsp;;</span><span class="i18n-es">una supuesta alianza entre Netflix y Stella Artois en torno al final de «Emily in Paris» (24 de diciembre) no corresponde a ningún anuncio oficial: la alianza real entre Stella Artois y Netflix es con la segunda temporada de «The Gentlemen», lanzada en septiembre de 2026;</span></span></li>
+        <li><span><span class="i18n-fr">la nouvelle identité «&nbsp;Ibéricos de España&nbsp;» et sa campagne «&nbsp;Toca Ibérico&nbsp;» (agence INNN) sont bien réelles, avec un pic de pression prévu en décembre, mais sans date de publication précise vérifiable&nbsp;;</span><span class="i18n-es">la nueva identidad «Ibéricos de España» y su campaña «Toca Ibérico» (agencia INNN) son reales, con un pico de presión previsto en diciembre, pero sin fecha de publicación precisa y verificable;</span></span></li>
+        <li><span><span class="i18n-fr">l'édition de Noël de la CUPRA Running Tribe à CASA SEAT Madrid a bien lieu le 22 décembre, mais aucun article daté n'a confirmé sa couverture presse dans la fenêtre&nbsp;;</span><span class="i18n-es">la edición navideña de la CUPRA Running Tribe en CASA SEAT Madrid sí se celebra el 22 de diciembre, pero ningún artículo fechado confirmó su cobertura de prensa dentro de la ventana;</span></span></li>
+        <li><span><span class="i18n-fr">plusieurs mises à jour martech bien réelles (nouveaux paliers Premium Company Page de LinkedIn, retrait temporaire des Shopping Ads de Google en Italie) sont confirmées mais publiées avant le 21 décembre.</span><span class="i18n-es">varias actualizaciones martech reales (nuevos niveles Premium Company Page de LinkedIn, retirada temporal de los Shopping Ads de Google en Italia) están confirmadas pero se publicaron antes del 21 de diciembre.</span></span></li>
+      </ul>
 
+      <p class="note-sources"><span><span class="i18n-fr">De nombreux sites de presse spécialisée (Control Publicidad, IPMARK, MarketingDirecto, ReasonWhy, Martech.org, The Drum, Agile Brand Guide, Emprendedores.es) sont par ailleurs restés inaccessibles en lecture directe depuis cet environnement, ce qui a limité la vérification des dates à la lecture des extraits de recherche. Cette fenêtre tombe aussi en plein creux des fêtes — un vendredi, un samedi et la veille de Noël — traditionnellement la période la plus calme de l'année pour la presse marketing. Rendez-vous dans deux jours pour la prochaine édition, qui devrait retrouver un rythme de publication plus normal après les fêtes.</span><span class="i18n-es">Además, numerosos sitios de prensa especializada (Control Publicidad, IPMARK, MarketingDirecto, ReasonWhy, Martech.org, The Drum, Agile Brand Guide, Emprendedores.es) permanecieron inaccesibles para lectura directa desde este entorno, lo que limitó la verificación de fechas a los fragmentos de búsqueda. Esta ventana cae además en pleno bache navideño — un viernes, un sábado y la víspera de Navidad — tradicionalmente el período más tranquilo del año para la prensa de marketing. Nos vemos dentro de dos días con la próxima edición, que debería recuperar un ritmo de publicación más normal tras las fiestas.</span></span></p>
     </div>
   </section>
-
-  <section class="carousel-section">
-    <h2 class="section-title"><span class="section-emoji">&#127902;&#65039;</span><span><span class="i18n-fr">Le carrousel de la p&eacute;riode</span><span class="i18n-es">El carrusel del per&iacute;odo</span></span></h2>
-    <div class="carousel" id="carousel" tabindex="0" aria-roledescription="carrousel" aria-label="Actus marquantes de la p&eacute;riode">
-      <div class="carousel-track" id="carousel-track">
-<div class="carousel-slide" data-theme="tech">
-          <div class="carousel-slide-media"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-fallback')"></div>
-          <div class="carousel-slide-content">
-            <span class="carousel-badge">&#128187; <span><span class="i18n-fr">Tech</span><span class="i18n-es">Tecnolog&iacute;a</span></span></span>
-            <h3><span><span class="i18n-fr">La pub IA doit désormais se dénoncer elle-même</span><span class="i18n-es">La publicidad con IA ya debe delatarse</span></span></h3>
-            <p><span><span class="i18n-fr">La Pennsylvanie impose la première étiquette anti-deepfake publicitaire des États-Unis.</span><span class="i18n-es">Pensilvania estrena la primera etiqueta antideepfake publicitaria de EE. UU.</span></span></p>
-          </div>
-        </div>
-      </div>
-      <button class="carousel-arrow prev" type="button" aria-label="Pr&eacute;c&eacute;dent">&#8249;</button>
-      <button class="carousel-arrow next" type="button" aria-label="Suivant">&#8250;</button>
-      <div class="carousel-dots" id="carousel-dots"></div>
-    </div>
-  </section>
-
-  <section class="theme-section" id="theme-tech">
-    <h2 class="section-title"><span class="section-emoji">&#128187;</span><span><span class="i18n-fr">Tech</span><span class="i18n-es">Tecnolog&iacute;a</span></span></h2>
-    <div class="card-grid">
-<article class="card" data-theme="tech" data-search="pennsylvania artificial intelligence deceptive advertising act sb 806 ia publicidad etiquetado deepfake" tabindex="0" role="button" aria-expanded="false" id="card-tech-0">
-<div class="card-media"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-media').classList.add('media-fallback')"><div class="fallback-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><path d="M8 13l2.5-3 2 2.5L16 9"/></svg></div><span class="badge"><span><span class="i18n-fr">Tech</span><span class="i18n-es">Tecnolog&iacute;a</span></span> <span class="badge-emoji">&#128187;</span></span></div>
-  <div class="card-body">
-    <div class="card-title-row">
-      <h3 class="card-title"><span><span class="i18n-fr">La Pennsylvanie impose l'étiquette obligatoire sur les pubs trafiquées par l'IA</span><span class="i18n-es">Pensilvania obliga a etiquetar la publicidad retocada por IA</span></span></h3>
-      <span class="read-tag">4 min</span>
-    </div>
-    <p class="card-fact"><span><span class="i18n-fr">Depuis aujourd'hui 21 décembre, la loi «&nbsp;Artificial Intelligence Deceptive Advertising Act&nbsp;» (SB 806) de l'État américain de Pennsylvanie est entrée en vigueur, 60 jours après sa signature par le gouverneur Josh Shapiro le 22 octobre. Elle impose un étiquetage clair, visible dès la première apparition et quasi impossible à retirer, pour toute publicité dont un visuel, une voix ou un avatar généré ou modifié par IA crée une fausse perception sur la nature, l'origine ou l'authenticité du produit ou service vendu. Les amendes civiles peuvent atteindre 3&nbsp;000 dollars par infraction, sans que l'intention de tromper ait besoin d'être prouvée.</span><span class="i18n-es">Desde hoy 21 de diciembre entra en vigor en Pensilvania la «Artificial Intelligence Deceptive Advertising Act» (SB 806), 60 días después de que el gobernador Josh Shapiro la firmara el 22 de octubre. La norma exige un etiquetado claro, visible desde la primera aparición y prácticamente imposible de retirar, en cualquier anuncio cuyo contenido visual, de voz o un avatar generado o alterado por IA cree una falsa percepción sobre la naturaleza, el origen o la autenticidad del producto o servicio anunciado. Las multas civiles pueden llegar a 3.000 dólares por infracción, sin necesidad de probar intención de engañar.</span></span></p>
-    <div class="card-more">
-      <p class="card-label"><span><span class="i18n-fr">Pourquoi ça compte</span><span class="i18n-es">Por qué importa</span></span></p>
-      <p class="card-why"><span><span class="i18n-fr">C'est la première loi étatique américaine à cibler spécifiquement la pub «&nbsp;deceptive by AI&nbsp;» plutôt que la publicité trompeuse en général — et elle supprime la clause d'intention qui figurait dans les premières versions du texte&nbsp;: une simple erreur de production suffit désormais à déclencher une sanction. L'Union européenne avance dans la même direction avec l'article 50 de l'AI Act, dont les obligations de transparence sur les contenus synthétiques sont déjà en vigueur depuis août 2026&nbsp;: la question n'est plus «&nbsp;si&nbsp;» mais «&nbsp;où et quand&nbsp;» ce type de règle va s'appliquer aux marques qui travaillent avec des visuels ou voix IA.</span><span class="i18n-es">Es la primera ley estatal estadounidense que apunta específicamente a la publicidad «deceptive by AI» en lugar de a la publicidad engañosa en general — y elimina la cláusula de intencionalidad que tenían los primeros borradores: un simple descuido de producción ya basta para activar una sanción. La Unión Europea avanza en la misma dirección con el artículo 50 del AI Act, cuyas obligaciones de transparencia sobre contenido sintético llevan en vigor desde agosto de 2026: la pregunta ya no es «si» sino «dónde y cuándo» este tipo de norma alcanzará a las marcas que trabajan con imágenes o voces generadas por IA.</span></span></p>
-      <p class="card-label"><span><span class="i18n-fr">Action concrète</span><span class="i18n-es">Acción concreta</span></span></p>
-      <p class="card-action">&#128161; <span><span class="i18n-fr">Pour toute campagne utilisant un visuel, une voix ou un avatar généré ou retouché par IA — même hors des États-Unis — intégrer dès le brief une checklist de disclosure (mention visible, affichée dès la première exposition, difficile à masquer)&nbsp;: c'est un service facile à valoriser auprès des clients qui commencent à utiliser l'IA générative sans connaître ces zones grises légales.</span><span class="i18n-es">Para cualquier campaña que use una imagen, voz o avatar generado o retocado por IA —incluso fuera de Estados Unidos— incorporar desde el brief una checklist de disclosure (mención visible, mostrada desde la primera exposición, difícil de ocultar): es un servicio fácil de poner en valor ante clientes que empiezan a usar IA generativa sin conocer estas zonas grises legales.</span></span></p>
-      <p class="card-source"><span><span class="i18n-fr">Source :</span><span class="i18n-es">Fuente:</span></span> <a href="https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/pennsylvania-enacts-an-ai-ad-disclosure-law-what-companies-need-to-know-before-december-21" target="_blank" rel="noopener noreferrer">Kelley Drye — Ad Law Access &#8599;</a></p>
-<div class="social-pack" hidden>
-  <div class="social-pack-inner">
-    <p class="social-row"><strong>Titular</strong><br>Pensilvania ya multa con 3.000 dólares los anuncios que la IA hizo parecer reales</p><p class="social-row"><strong>Descripción</strong><br>Desde el 21 de diciembre, la Artificial Intelligence Deceptive Advertising Act obliga en Pensilvania a etiquetar con claridad cualquier anuncio cuyo contenido generado o alterado por IA engañe sobre la naturaleza, origen o autenticidad de lo que se vende. No hace falta demostrar intención de engañar: basta con el efecto. Las multas civiles llegan a 3.000 dólares por infracción.</p><p class="social-row"><strong>Why it matters?</strong><br>Why it matters: es la primera ley estatal en EE.UU. que habla el idioma específico del engaño por IA, no de la publicidad engañosa genérica. ¿Cuántas marcas que ya usan avatares o voces IA en sus anuncios saben que la etiqueta ya no es opcional en algunos mercados?</p><p class="social-row"><strong>CC take</strong><br>CC TAKE: The deepfake disclaimer just became a line item in the production budget, not a nice-to-have.</p><p class="social-row"><strong>Copy out + CTA</strong><br>Mientras la UE ya exige transparencia sobre contenido sintético desde agosto, Pensilvania acaba de sumar su propia etiqueta con multa incluida. Si tu marca ya usa voces o rostros generados por IA en algún anuncio, ¿tienes ya pensado cómo y dónde pondrías esa etiqueta?</p><p class="social-row"><strong>Consejo muy Armi</strong><br>Consejo muy Armi: cuando reviso un storyboard con IA generativa, ahora añado una pregunta fija a mi checklist de producción: "¿esto podría parecer real a alguien que no sabe que es IA?". Si la respuesta es sí, lo cuento como coste de etiquetado, no como extra.</p>
-    <button class="social-copy-btn" type="button" data-pack="Titular\nPensilvania ya multa con 3.000 dólares los anuncios que la IA hizo parecer reales\nDescripción\nDesde el 21 de diciembre, la Artificial Intelligence Deceptive Advertising Act obliga en Pensilvania a etiquetar con claridad cualquier anuncio cuyo contenido generado o alterado por IA engañe sobre la naturaleza, origen o autenticidad de lo que se vende. No hace falta demostrar intención de engañar: basta con el efecto. Las multas civiles llegan a 3.000 dólares por infracción.\nWhy it matters?\nWhy it matters: es la primera ley estatal en EE.UU. que habla el idioma específico del engaño por IA, no de la publicidad engañosa genérica. ¿Cuántas marcas que ya usan avatares o voces IA en sus anuncios saben que la etiqueta ya no es opcional en algunos mercados?\nCC take\nCC TAKE: The deepfake disclaimer just became a line item in the production budget, not a nice-to-have.\nCopy out + CTA\nMientras la UE ya exige transparencia sobre contenido sintético desde agosto, Pensilvania acaba de sumar su propia etiqueta con multa incluida. Si tu marca ya usa voces o rostros generados por IA en algún anuncio, ¿tienes ya pensado cómo y dónde pondrías esa etiqueta?\nConsejo muy Armi\nConsejo muy Armi: cuando reviso un storyboard con IA generativa, ahora añado una pregunta fija a mi checklist de producción: \"¿esto podría parecer real a alguien que no sabe que es IA?\". Si la respuesta es sí, lo cuento como coste de etiquetado, no como extra.">&#128203; <span><span class="i18n-fr">Copier</span><span class="i18n-es">Copiar</span></span></button>
-  </div>
-</div>
-    </div>
-    <div class="card-btn-row">
-      <button class="card-toggle" type="button" aria-hidden="true"><span class="card-toggle-label"><span><span class="i18n-fr">Voir plus</span><span class="i18n-es">Ver más</span></span></span> <span class="chevron">&#9662;</span></button>
-      <div class="card-btn-actions">
-        <button class="card-social-toggle" type="button"><span><span class="i18n-fr">&#128241; Copy réseaux</span><span class="i18n-es">&#128241; Copy redes</span></span></button>
-      </div>
-    </div>
-  </div>
-</article>
-
-    </div>
-  </section>
-
-  <p class="no-results" id="no-results" hidden><span><span class="i18n-fr">Aucun r&eacute;sultat pour cette recherche.</span><span class="i18n-es">Ning&uacute;n resultado para esta b&uacute;squeda.</span></span></p>
 
   <footer>
-    <p><span><span class="i18n-fr">Veille personnelle &mdash; branding, marketing, activation de marque. Espagne &amp; Europe. &Eacute;dition du 21 d&eacute;cembre 2026.</span><span class="i18n-es">Vigilancia personal &mdash; branding, marketing, activaci&oacute;n de marca. Espa&ntilde;a y Europa. Edici&oacute;n del 21 de diciembre de 2026.</span></span></p>
+    <p><span><span class="i18n-fr">Veille personnelle &mdash; branding, marketing, activation de marque. Espagne &amp; Europe. &Eacute;dition du 23 d&eacute;cembre 2026.</span><span class="i18n-es">Vigilancia personal &mdash; branding, marketing, activaci&oacute;n de marca. Espa&ntilde;a y Europa. Edici&oacute;n del 23 de diciembre de 2026.</span></span></p>
   </footer>
 </main>
 
@@ -355,159 +180,10 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
   }
   document.querySelectorAll('.stat-num[data-target]').forEach(function(el){ animateCount(el, 900); });
 
-  // ----- Chip filters + search -----
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-  var searchInput = document.getElementById('search-input');
-  var currentFilter = 'all';
-
-  function applyFilters(){
-    var q = searchInput ? searchInput.value.toLowerCase().trim() : '';
-    var visibleCount = 0;
-    cards.forEach(function(card){
-      var themeMatch = currentFilter === 'all' || card.getAttribute('data-theme') === currentFilter;
-      var textMatch = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
-      var show = themeMatch && textMatch;
-      card.hidden = !show;
-      if (show) visibleCount++;
-    });
-    document.querySelectorAll('.theme-section').forEach(function(section){
-      var visible = section.querySelectorAll('.card:not([hidden])').length;
-      section.style.display = visible === 0 ? 'none' : '';
-    });
-    var noResults = document.getElementById('no-results');
-    if (noResults) noResults.hidden = visibleCount !== 0;
-  }
-
-  chips.forEach(function(chip){
-    chip.addEventListener('click', function(){
-      chips.forEach(function(c){ c.classList.remove('active'); });
-      chip.classList.add('active');
-      currentFilter = chip.getAttribute('data-filter');
-      applyFilters();
-    });
-  });
-  if (searchInput) searchInput.addEventListener('input', applyFilters);
-
-  // ----- Card expand/collapse -----
-  cards.forEach(function(card){
-    function toggle(e){
-      if (e && e.target && e.target.closest('.card-social-toggle')) return;
-      if (e && e.target && e.target.closest('.social-pack')) return;
-      if (e && e.target && e.target.closest('a')) return;
-      var expanded = card.classList.toggle('expanded');
-      card.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    }
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', function(e){
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); }
-    });
-    var socialBtn = card.querySelector('.card-social-toggle');
-    var socialPack = card.querySelector('.social-pack');
-    if (socialBtn && socialPack) {
-      socialBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        socialPack.hidden = !socialPack.hidden;
-      });
-    }
-    var copyBtn = card.querySelector('.social-copy-btn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        var text = (copyBtn.getAttribute('data-pack') || '').replace(/\\n/g, '\n');
-        function done(ok){
-          copyBtn.classList.toggle('copied', ok);
-          setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1800);
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
-        } else {
-          try {
-            var ta = document.createElement('textarea');
-            ta.value = text; document.body.appendChild(ta); ta.select();
-            var ok = document.execCommand('copy');
-            document.body.removeChild(ta);
-            done(ok);
-          } catch(err){ done(false); }
-        }
-      });
-    }
-  });
-
-  // ----- Carousel -----
-  var track = document.getElementById('carousel-track');
-  var carousel = document.getElementById('carousel');
-  if (track && carousel) {
-    var slides = Array.prototype.slice.call(track.children);
-    var dotsWrap = document.getElementById('carousel-dots');
-    var current = 0;
-    var autoplayTimer = null;
-
-    slides.forEach(function(_, i){
-      var dot = document.createElement('button');
-      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', 'Slide ' + (i+1));
-      dot.addEventListener('click', function(){ goTo(i, true); });
-      if (dotsWrap) dotsWrap.appendChild(dot);
-    });
-    var dots = dotsWrap ? Array.prototype.slice.call(dotsWrap.children) : [];
-
-    function goTo(i, manual){
-      current = (i + slides.length) % slides.length;
-      track.style.transform = 'translateX(-' + (current * 100) + '%)';
-      dots.forEach(function(d, idx){ d.classList.toggle('active', idx === current); });
-      if (manual) restartAutoplay();
-    }
-    function next(){ goTo(current + 1); }
-    function prev(){ goTo(current - 1); }
-
-    var prevBtn = document.querySelector('.carousel-arrow.prev');
-    var nextBtn = document.querySelector('.carousel-arrow.next');
-    if (prevBtn) prevBtn.addEventListener('click', function(){ prev(); restartAutoplay(); });
-    if (nextBtn) nextBtn.addEventListener('click', function(){ next(); restartAutoplay(); });
-
-    carousel.addEventListener('keydown', function(e){
-      if (e.key === 'ArrowRight') { next(); restartAutoplay(); }
-      if (e.key === 'ArrowLeft') { prev(); restartAutoplay(); }
-    });
-
-    function startAutoplay(){
-      if (slides.length < 2) return;
-      autoplayTimer = setInterval(next, 5500);
-    }
-    function stopAutoplay(){ if (autoplayTimer) { clearInterval(autoplayTimer); autoplayTimer = null; } }
-    function restartAutoplay(){ stopAutoplay(); startAutoplay(); }
-
-    carousel.addEventListener('mouseenter', stopAutoplay);
-    carousel.addEventListener('mouseleave', startAutoplay);
-
-    var touchStartX = null;
-    carousel.addEventListener('touchstart', function(e){ touchStartX = e.changedTouches[0].clientX; }, {passive:true});
-    carousel.addEventListener('touchend', function(e){
-      if (touchStartX === null) return;
-      var dx = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); restartAutoplay(); }
-      touchStartX = null;
-    }, {passive:true});
-
-    startAutoplay();
-  }
-
   // ----- Scroll reveal (motion-safe) -----
   (function(){
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (!('IntersectionObserver' in window)) return;
-    var groups = Array.prototype.slice.call(document.querySelectorAll('.card-grid, .top5-grid'));
-    groups.forEach(function(group){
-      Array.prototype.slice.call(group.children).forEach(function(el, i){
-        el.classList.add('reveal-init');
-        el.style.transitionDelay = (i * 70) + 'ms';
-      });
-    });
-    Array.prototype.slice.call(document.querySelectorAll('.carousel-section, .quicklinks')).forEach(function(el){
-      el.classList.add('reveal-init');
-    });
     var observer = new IntersectionObserver(function(entries){
       entries.forEach(function(entry){
         if (entry.isIntersecting){
@@ -519,25 +195,10 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
     Array.prototype.slice.call(document.querySelectorAll('.reveal-init')).forEach(function(el){ observer.observe(el); });
   })();
 
-  // ----- Sticky header blur on scroll -----
-  (function(){
-    var controlsBar = document.querySelector('.controls');
-    if (!controlsBar) return;
-    function onControlsScroll(){
-      controlsBar.classList.toggle('is-scrolled', (window.scrollY || document.documentElement.scrollTop) > 8);
-    }
-    window.addEventListener('scroll', onControlsScroll, { passive: true });
-    onControlsScroll();
-  })();
-
   // ----- FR / ES language toggle -----
   var currentLang = 'fr';
   try { if (localStorage.getItem('veille-lang') === 'es') currentLang = 'es'; } catch(e){}
   var langToggleBtn = document.getElementById('lang-toggle');
-  var I18N_UI = {
-    fr: { searchPlaceholder: 'Rechercher un mot-clé (marque, thème…)' },
-    es: { searchPlaceholder: 'Buscar una palabra clave (marca, tema…)' }
-  };
   function applyLang(lang, save){
     currentLang = lang;
     document.body.classList.toggle('lang-es', lang === 'es');
@@ -547,7 +208,6 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
       if (frSpan) frSpan.classList.toggle('active', lang === 'fr');
       if (esSpan) esSpan.classList.toggle('active', lang === 'es');
     }
-    if (searchInput && I18N_UI[lang]) searchInput.setAttribute('placeholder', I18N_UI[lang].searchPlaceholder);
     if (save) { try { localStorage.setItem('veille-lang', lang); } catch(e){} }
   }
   function switchLang(lang, save){
@@ -565,8 +225,6 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
     });
   }
   applyLang(currentLang, false);
-
-  applyFilters();
 })();
 
 </script>
