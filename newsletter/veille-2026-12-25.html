@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newsletter — Veille Branding &amp; Marketing — 25 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#F3EDE2; --panel:#FBF8F2; --panel-line:#E4DACB; --ink:#2B2621; --ink-soft:#7A7167;
+  --accent:#B27A50; --accent-soft:#DCC7AE; --dark:#2B2621;
+  --font:'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--bg); color:var(--ink); font-family:var(--font); font-weight:400; line-height:1.55; -webkit-font-smoothing:antialiased;}
+.toolbar{max-width:600px; margin:0 auto; padding:16px 20px 0; display:flex; align-items:center; justify-content:flex-end; gap:10px;}
+#copy-btn{font-family:var(--font); font-weight:700; font-size:13px; color:#fff; background:var(--accent); border:none; border-radius:999px; padding:10px 18px; cursor:pointer; transition:transform .15s ease;}
+#copy-btn:hover{transform:translateY(-2px);}
+#copy-btn.copied{background:var(--dark);}
+.lang-toggle{font-family:var(--font); font-weight:600; font-size:12.5px; color:var(--ink); background:var(--panel); border:1px solid var(--panel-line); border-radius:999px; padding:9px 16px; cursor:pointer; white-space:nowrap; display:inline-flex; align-items:center; gap:6px;}
+.lang-toggle-fr,.lang-toggle-es{opacity:.5;}
+.lang-toggle-fr.active,.lang-toggle-es.active{opacity:1; font-weight:800; color:var(--accent);}
+.email-wrap{max-width:600px; margin:0 auto; padding:20px;}
+.email{background:var(--panel); border-radius:14px; overflow:hidden; border:1px solid var(--panel-line);}
+.email-header{background:var(--dark); color:#F3EDE2; padding:34px 28px;}
+.eyebrow{font-family:var(--font); font-weight:700; letter-spacing:.1em; text-transform:uppercase; font-size:11px; color:var(--accent-soft); margin:0 0 10px;}
+.email-header h1{font-family:var(--font); font-weight:800; font-size:23px; line-height:1.28; margin:0 0 10px;}
+.email-header p{font-size:13.5px; color:#D9CFC0; margin:0;}
+.email-body{padding:28px;}
+.intro{font-size:14.5px; color:var(--ink); margin:0 0 20px; line-height:1.6;}
+.note-block{font-size:13.5px; color:var(--ink); margin:0 0 18px; line-height:1.65; background:var(--bg); border:1px solid var(--panel-line); border-radius:10px; padding:16px 18px;}
+.note-block ul{margin:8px 0; padding-left:18px;}
+.note-block li{margin-bottom:8px;}
+.note-sources{font-size:12px; color:var(--ink-soft); margin:0;}
+.cta-row{text-align:center; margin:26px 0 6px;}
+.cta{display:inline-block; font-family:var(--font); font-weight:700; font-size:13.5px; color:#fff; background:var(--dark); text-decoration:none; border-radius:999px; padding:12px 24px;}
+.email-footer{background:var(--bg); padding:20px 28px; text-align:center; color:var(--ink-soft); font-size:12px;}
+.email-footer p{margin:4px 0;}
+.email-footer a{color:var(--accent);}
+@media (max-width:480px){ .email-header{padding:26px 20px;} .email-body{padding:20px;} .email-footer{padding:16px 20px;} }
+.i18n-es{display:none;}
+body.lang-es .i18n-fr{display:none;}
+body.lang-es .i18n-es{display:inline;}
+
+/* --- Micro-interactions & scroll-reveal (motion-safe) --- */
+.email{transition:opacity .15s ease;}
+body.lang-fade .email{opacity:.45;}
+.cta{transition:transform .2s cubic-bezier(.25,.8,.25,1), background-color .2s ease;}
+.cta:hover{transform:translateY(-2px);}
+@media (prefers-reduced-motion: no-preference){
+  .reveal-init{opacity:0; transform:translateY(16px); transition:opacity .45s ease-out, transform .45s ease-out;}
+  .reveal-init.reveal-in{opacity:1; transform:translateY(0);}
+}
+@media (prefers-reduced-motion: reduce){
+  .email, .cta{transition:none !important;}
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="toolbar">
+  <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma"><span class="lang-toggle-fr active">&#x1F1EB;&#x1F1F7; FR</span><span>&middot;</span><span class="lang-toggle-es">&#x1F1EA;&#x1F1F8; ES</span></button>
+  <button id="copy-btn" type="button"><span class="copy-btn-label"><span><span class="i18n-fr">&#128203; Copier le texte</span><span class="i18n-es">&#128203; Copiar el texto</span></span></span></button>
+</div>
+
+<div class="email-wrap">
+  <div class="email" id="email-content">
+
+    <div class="email-header">
+      <p class="eyebrow"><span><span class="i18n-fr">Veille Branding &middot; Marketing &middot; Exp&eacute;rience de marque</span><span class="i18n-es">Vigilancia de Branding &middot; Marketing &middot; Experiencia de marca</span></span></p>
+      <h1><span><span class="i18n-fr">Jour de Noël&nbsp;: la presse marketing observe, elle aussi, le jour chômé</span><span class="i18n-es">Día de Navidad: la prensa de marketing también se toma fiesta</span></span></h1>
+      <p><span><span class="i18n-fr">25 d&eacute;cembre 2026 &middot; P&eacute;riode du 23 au 25 d&eacute;cembre 2026 &mdash; aucune actu retenue cette fois.</span><span class="i18n-es">25 de diciembre de 2026 &middot; Per&iacute;odo del 23 al 25 de diciembre de 2026 &mdash; ninguna noticia seleccionada esta vez.</span></span></p>
+    </div>
+
+    <div class="email-body">
+      <p class="intro"><span><span class="i18n-fr">Édition blanche, par rigueur plutôt que par manque d'effort&nbsp;: 17 recherches sur les 8 thématiques (marketing, branding, tech, événements, expériences B2B/B2C, pop-up stores, idées d'activation) n'ont fait remonter aucune actu dont la date de publication soit vérifiable entre le 23 et le 25 décembre 2026 — la veille et le jour de Noël, soit le creux absolu de l'année pour la presse marketing.</span><span class="i18n-es">Edición en blanco, por rigor y no por falta de esfuerzo: 17 búsquedas sobre las 8 temáticas (marketing, branding, tecnología, eventos, experiencias B2B/B2C, tiendas pop-up, ideas de activación) no hicieron emerger ninguna noticia con fecha de publicación verificable entre el 23 y el 25 de diciembre de 2026 — la víspera y el día de Navidad, el vacío absoluto del año para la prensa de marketing.</span></span></p>
+
+      <div class="note-block reveal-init">
+        <p><span><span class="i18n-fr"><strong>Pistes écartées&nbsp;:</strong></span><span class="i18n-es"><strong>Pistas descartadas:</strong></span></span></p>
+        <ul>
+          <li><span><span class="i18n-fr">le Top 10 Navidad 2026 de Marketing4eCommerce (Lotería Nacional, Gula del Norte) est daté du 16 décembre&nbsp;;</span><span class="i18n-es">el Top 10 Navidad 2026 de Marketing4eCommerce (Lotería Nacional, Gula del Norte) está fechado el 16 de diciembre;</span></span></li>
+          <li><span><span class="i18n-fr">le spot «&nbsp;La Navidad siempre gana&nbsp;» de Mediaset España (LLYC) a été dévoilé le 6 décembre&nbsp;;</span><span class="i18n-es">el spot «La Navidad siempre gana» de Mediaset España (LLYC) se estrenó el 6 de diciembre;</span></span></li>
+          <li><span><span class="i18n-fr">les pop-up stores de Noël d'AVA (Belgique) ont été annoncés dès le 30 octobre&nbsp;;</span><span class="i18n-es">las pop-up navideñas de AVA (Bélgica) se anunciaron ya el 30 de octubre;</span></span></li>
+          <li><span><span class="i18n-fr">le rapport Nomad Luxe sur les pop-up stores londoniens date du 15 décembre.</span><span class="i18n-es">el informe de Nomad Luxe sobre las pop-up londinenses es del 15 de diciembre.</span></span></li>
+        </ul>
+        <p class="note-sources"><span><span class="i18n-fr">Cette fenêtre couvre exactement la veille et le jour de Noël — le creux absolu de l'année pour la presse marketing. Prochaine édition dans 2 jours, le 27 décembre.</span><span class="i18n-es">Esta ventana cubre exactamente la víspera y el día de Navidad — el vacío absoluto del año para la prensa de marketing. Próxima edición dentro de 2 días, el 27 de diciembre.</span></span></p>
+      </div>
+
+      <div class="cta-row">
+        <a class="cta" href="../reports/veille-2026-12-25.html"><span><span class="i18n-fr">Lire le rapport complet &#8594;</span><span class="i18n-es">Leer el informe completo &#8594;</span></span></a>
+      </div>
+    </div>
+
+    <div class="email-footer">
+      <p><span><span class="i18n-fr">Veille personnelle &#8212; branding, marketing, activation de marque. Espagne &amp; Europe.</span><span class="i18n-es">Vigilancia personal &#8212; branding, marketing, activaci&oacute;n de marca. Espa&ntilde;a y Europa.</span></span></p>
+      <p><span><span class="i18n-fr">&#201;dition du 25 d&eacute;cembre 2026</span><span class="i18n-es">Edici&oacute;n del 25 de diciembre de 2026</span></span> &middot; <a href="../archive.html"><span><span class="i18n-fr">Voir toutes les archives</span><span class="i18n-es">Ver todos los archivos</span></span></a></p>
+    </div>
+
+  </div>
+</div>
+<script>
+
+(function(){
+  "use strict";
+  var btn = document.getElementById('copy-btn');
+  var content = document.getElementById('email-content');
+
+  // ----- Scroll reveal (motion-safe) -----
+  (function(){
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!('IntersectionObserver' in window)) return;
+    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal-init'));
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          entry.target.classList.add('reveal-in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){ observer.observe(el); });
+  })();
+
+  var currentLang = 'fr';
+  try { if (localStorage.getItem('veille-lang') === 'es') currentLang = 'es'; } catch(e){}
+  var langToggleBtn = document.getElementById('lang-toggle');
+  var copyLabel = btn ? btn.querySelector('.copy-btn-label') : null;
+  var I18N = {
+    fr: { copy: '&#128203; Copier le texte', copied: '&#9989; Copi&eacute; !', failed: '&#9888;&#65039; S&eacute;lectionnez et copiez manuellement' },
+    es: { copy: '&#128203; Copiar el texto', copied: '&#9989; &iexcl;Copiado!', failed: '&#9888;&#65039; Selecciona y copia manualmente' }
+  };
+  function applyLang(lang, save){
+    currentLang = lang;
+    document.body.classList.toggle('lang-es', lang === 'es');
+    if (langToggleBtn) {
+      var frSpan = langToggleBtn.querySelector('.lang-toggle-fr');
+      var esSpan = langToggleBtn.querySelector('.lang-toggle-es');
+      if (frSpan) frSpan.classList.toggle('active', lang === 'fr');
+      if (esSpan) esSpan.classList.toggle('active', lang === 'es');
+    }
+    if (save) { try { localStorage.setItem('veille-lang', lang); } catch(e){} }
+  }
+  function switchLang(lang, save){
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) { applyLang(lang, save); return; }
+    document.body.classList.add('lang-fade');
+    setTimeout(function(){
+      applyLang(lang, save);
+      requestAnimationFrame(function(){ document.body.classList.remove('lang-fade'); });
+    }, 150);
+  }
+  if (langToggleBtn) {
+    langToggleBtn.addEventListener('click', function(){ switchLang(currentLang === 'es' ? 'fr' : 'es', true); });
+  }
+  applyLang(currentLang, false);
+  if (!btn || !content) return;
+  btn.addEventListener('click', function(){
+    var text = content.innerText;
+    function done(ok){
+      if (copyLabel) copyLabel.innerHTML = ok ? I18N[currentLang].copied : I18N[currentLang].failed;
+      btn.classList.toggle('copied', ok);
+      setTimeout(function(){
+        if (copyLabel) copyLabel.innerHTML = '<span class="i18n-fr">&#128203; Copier le texte</span><span class="i18n-es">&#128203; Copiar el texto</span>';
+        btn.classList.remove('copied');
+      }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+    } else {
+      try {
+        var range = document.createRange();
+        range.selectNode(content);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        var ok = document.execCommand('copy');
+        sel.removeAllRanges();
+        done(ok);
+      } catch (e) { done(false); }
+    }
+  });
+})();
+
+</script>
+
+</body>
+</html>
