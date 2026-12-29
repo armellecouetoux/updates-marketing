@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Veille Branding &amp; Marketing — 27 décembre 2026</title>
+<title>Veille Branding &amp; Marketing — 29 décembre 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ header.masthead{background:var(--dark); color:#F3EDE2; padding:52px 0 44px; posi
 .header-actions{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
 h1.title{font-family:var(--font); font-weight:800; font-size:clamp(26px, 4.2vw, 44px); line-height:1.18; margin:18px 0 14px; max-width:920px; position:relative;}
 h1.title .accent-underline{border-bottom:3px solid var(--accent); padding-bottom:2px;}
-.subline{font-size:15px; color:#D9CFC0; max-width:680px; margin:0; position:relative;}
+.subline{font-size:15px; color:#D9CFC0; max-width:700px; margin:0; position:relative;}
 .newsletter-cta{display:inline-flex; align-items:center; gap:8px; font-family:var(--font); font-weight:700; font-size:13px; color:var(--dark); text-decoration:none; background:var(--accent-soft); border-radius:999px; padding:10px 20px; transition:transform .15s ease, background .15s ease; white-space:nowrap;}
 .newsletter-cta:hover{transform:translateY(-2px); background:#e9d9c4;}
 .archive-cta{display:inline-flex; align-items:center; gap:8px; font-family:var(--font); font-weight:600; font-size:12.5px; color:#F3EDE2; text-decoration:none; background:transparent; border:1px solid rgba(243,237,226,.4); border-radius:999px; padding:9px 18px; transition:background .15s ease, border-color .15s ease; white-space:nowrap;}
@@ -54,93 +54,18 @@ h1.title .accent-underline{border-bottom:3px solid var(--accent); padding-bottom
 .lang-toggle-sep{opacity:.4;}
 
 main{padding:40px 0 20px;}
-.controls{display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; margin-bottom:36px; position:sticky; top:0; background:var(--bg); z-index:50; padding:14px 0; border-bottom:1px solid var(--panel-line);}
-.chips{display:flex; flex-wrap:wrap; gap:8px;}
-.chip{font-family:var(--font); font-weight:600; font-size:12.5px; letter-spacing:.02em; background:var(--panel); color:var(--ink); border:1px solid var(--panel-line); border-radius:999px; padding:8px 16px; cursor:pointer; transition:all .15s ease; white-space:nowrap;}
-.chip:hover{border-color:var(--accent); transform:translateY(-1px);}
-.chip.active{background:var(--dark); color:#F3EDE2; border-color:var(--dark);}
-.search-wrap{flex:0 1 320px; min-width:220px;}
-#search-input{width:100%; font-family:var(--font); font-size:13.5px; padding:10px 16px; border:1px solid var(--panel-line); border-radius:999px; background:var(--panel); color:var(--ink);}
-#search-input:focus{outline:2px solid var(--accent); outline-offset:1px;}
-
 .section-title{font-family:var(--font); font-weight:800; font-size:23px; color:var(--ink); margin:0 0 22px; display:flex; align-items:center; gap:10px;}
 .section-emoji{font-size:22px;}
-.section-intro{font-size:14px; color:var(--ink-soft); margin:-12px 0 22px; max-width:680px;}
-.top5-section{margin-bottom:56px;}
-.top5-title{font-size:27px;}
-.top5-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:22px;}
 
-.theme-section{margin-bottom:52px; scroll-margin-top:90px;}
-.card-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:20px;}
+.edition-note{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:30px 32px; margin-bottom:40px; font-size:14.5px; color:var(--ink); line-height:1.7;}
+.edition-note p{margin:0 0 16px;}
+.edition-note p:last-child{margin-bottom:0;}
+.edition-note ul{margin:0 0 16px; padding-left:20px;}
+.edition-note li{margin-bottom:10px;}
+.edition-note .note-label{font-family:var(--font); font-weight:800; font-size:12px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:14px;}
+.edition-note .note-sources{font-size:13px; color:var(--ink-soft);}
 
-.card{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); overflow:hidden; cursor:pointer; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; display:flex; flex-direction:column; box-shadow:0 1px 2px rgba(43,38,33,.04);}
-.card:hover{transform:translateY(-4px); box-shadow:0 10px 24px rgba(43,38,33,.10); border-color:var(--accent);}
-.card:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
-.card-media{position:relative; aspect-ratio:5/3; overflow:hidden; background:var(--dark);}
-.card-media img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s ease;}
-.card:hover .card-media img{transform:scale(1.05);}
-.card-media .fallback-icon{display:none; width:100%; height:100%; align-items:center; justify-content:center; color:var(--accent-soft); background:linear-gradient(135deg,#3A332B,#2B2621);}
-.card-media.media-fallback .fallback-icon{display:flex;}
-.card-media.media-fallback img{display:none;}
-.card-media .badge{position:absolute; top:12px; left:12px; background:rgba(251,248,242,.94); color:var(--ink); font-family:var(--font); font-weight:700; font-size:11px; letter-spacing:.03em; padding:6px 12px; border-radius:999px; display:flex; align-items:center; gap:5px;}
-.card-body{padding:20px 20px 16px; display:flex; flex-direction:column; gap:10px; flex:1;}
-.card-title-row{display:flex; align-items:baseline; justify-content:space-between; gap:10px;}
-.card-title{font-family:var(--font); font-weight:700; font-size:18px; line-height:1.28; color:var(--ink); margin:0;}
-.read-tag{font-family:var(--font); font-weight:600; font-size:11px; color:var(--ink-soft); white-space:nowrap;}
-.card-fact{font-size:14px; color:var(--ink); margin:0; line-height:1.55;}
-.card-more{max-height:0; opacity:0; overflow:hidden; transition:max-height .4s ease, opacity .3s ease, margin .4s ease;}
-.card.expanded .card-more{max-height:1400px; opacity:1; margin-top:4px;}
-.card-label{font-family:var(--font); font-weight:700; font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); margin:12px 0 4px;}
-.card-why, .card-action{font-size:13.5px; color:var(--ink); margin:0 0 4px; line-height:1.5;}
-.card-source{font-size:12.5px; color:var(--ink-soft); margin:10px 0 0;}
-.card-source a{color:var(--ink); font-weight:600; text-decoration:none; border-bottom:1px solid var(--panel-line);}
-.card-source a:hover{border-color:var(--accent);}
-.card-btn-row{margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:8px;}
-.card-toggle{background:none; border:none; cursor:pointer; font-family:var(--font); font-weight:600; font-size:12px; color:var(--ink-soft); padding:6px 0; display:flex; align-items:center; gap:4px;}
-.chevron{transition:transform .25s ease; display:inline-block;}
-.card.expanded .chevron{transform:rotate(180deg);}
-.card.expanded .card-toggle{color:var(--accent);}
-.card-social-toggle{background:none; border:1px solid var(--panel-line); border-radius:999px; cursor:pointer; font-family:var(--font); font-weight:600; font-size:11.5px; color:var(--ink-soft); padding:6px 12px; transition:border-color .15s ease, color .15s ease;}
-.card-social-toggle:hover{border-color:var(--accent); color:var(--accent);}
-.card-btn-actions{display:flex; align-items:center; gap:8px;}
-
-.social-pack{margin-top:10px; border-top:1px dashed var(--panel-line); padding-top:10px;}
-.social-pack-inner{background:var(--bg); border:1px solid var(--panel-line); border-radius:12px; padding:14px 16px;}
-.social-row{font-size:12.5px; color:var(--ink); margin:0 0 8px; line-height:1.5;}
-.social-row strong{color:var(--accent); display:block; font-size:11px; letter-spacing:.04em; text-transform:uppercase; margin-bottom:2px;}
-.social-copy-btn{font-family:var(--font); font-weight:700; font-size:12px; color:var(--ink); background:var(--accent-soft); border:none; border-radius:999px; padding:8px 16px; cursor:pointer; margin-top:4px; transition:background .15s ease;}
-.social-copy-btn:hover{background:#e9d9c4;}
-.social-copy-btn.copied{background:var(--accent); color:#fff;}
-
-.top5-hero{position:relative;}
-.top5-hero .card-media{aspect-ratio:16/10;}
-.top5-hero::before{content:"★"; position:absolute; top:14px; right:14px; z-index:2; background:var(--dark); color:#F3EDE2; width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:13px;}
-.top5-hero .card-title{font-size:19px;}
-
-.no-results{text-align:center; color:var(--ink-soft); font-family:var(--font); font-weight:600; padding:40px 0; font-size:15px;}
-.card[hidden]{display:none;}
-
-/* Carrousel */
-.carousel-section{margin-bottom:56px;}
-.carousel{position:relative; border-radius:var(--radius); overflow:hidden; background:linear-gradient(135deg, #d8cbb6 0%, #cbb99e 100%); outline:none;}
-.carousel-track{display:flex; transition:transform .5s cubic-bezier(.65,0,.35,1);}
-.carousel-slide{flex:0 0 100%; display:flex; align-items:flex-end; min-height:340px; position:relative; padding:32px;}
-.carousel-slide-media{position:absolute; inset:0; z-index:0;}
-.carousel-slide-media img{width:100%; height:100%; object-fit:cover; display:block; opacity:.55;}
-.carousel-slide-media::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(43,38,33,.82) 0%, rgba(43,38,33,.25) 60%, rgba(43,38,33,.15) 100%);}
-.carousel-slide-media.media-fallback img{display:none;}
-.carousel-slide-content{position:relative; z-index:1; max-width:640px; color:#F3EDE2;}
-.carousel-badge{display:inline-block; font-family:var(--font); font-weight:700; font-size:11px; letter-spacing:.03em; background:rgba(243,237,226,.16); border:1px solid rgba(243,237,226,.35); border-radius:999px; padding:6px 14px; margin-bottom:14px;}
-.carousel-slide-content h3{font-family:var(--font); font-weight:800; font-size:clamp(19px,2.6vw,25px); line-height:1.25; margin:0 0 10px; color:#F3EDE2;}
-.carousel-slide-content p{font-size:14px; color:#E4D9C8; margin:0; max-width:520px;}
-.carousel-arrow{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:40px; height:40px; border-radius:50%; border:1px solid rgba(243,237,226,.4); background:rgba(43,38,33,.55); color:#F3EDE2; font-size:17px; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:background .15s ease;}
-.carousel-arrow:hover{background:var(--accent);}
-.carousel-arrow.prev{left:16px;}
-.carousel-arrow.next{right:16px;}
-.carousel-dots{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; padding:16px 10px 4px; position:relative; z-index:1; max-height:44px; overflow-y:auto;}
-.carousel-dot{width:8px; height:8px; border-radius:50%; background:rgba(43,38,33,.25); border:none; cursor:pointer; padding:0;}
-.carousel-dot.active{background:var(--accent); width:20px; border-radius:6px; transition:width .2s ease;}
-@media (max-width:640px){ .carousel-slide{min-height:280px; padding:22px;} .carousel-arrow{width:34px; height:34px; font-size:14px;} }
+.quiet-badge{display:inline-flex; align-items:center; gap:8px; background:var(--dark); color:#F3EDE2; font-family:var(--font); font-weight:700; font-size:12.5px; letter-spacing:.03em; border-radius:999px; padding:8px 18px; margin-bottom:22px;}
 
 .quicklinks{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:24px 26px; margin-bottom:20px;}
 .quicklinks ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;}
@@ -150,14 +75,9 @@ main{padding:40px 0 20px;}
 .quicklink-source{color:var(--ink-soft);}
 .quicklinks a{color:var(--accent); font-weight:700; text-decoration:none;}
 
-.edition-note{background:var(--panel); border:1px solid var(--panel-line); border-radius:var(--radius); padding:24px 26px; margin-bottom:40px; font-size:13.5px; color:var(--ink); line-height:1.65;}
-.edition-note p{margin:0 0 12px;}
-.edition-note p:last-child{margin-bottom:0;}
-.edition-note .note-label{font-family:var(--font); font-weight:800; font-size:12px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:12px;}
-
 footer{margin-top:40px; padding:28px 0 50px; border-top:1px solid var(--panel-line); color:var(--ink-soft); font-size:13px;}
 
-@media (max-width:640px){ header.masthead{padding:40px 0 36px;} .controls{position:static;} .stats-row{gap:24px;} }
+@media (max-width:640px){ header.masthead{padding:40px 0 36px;} .stats-row{gap:24px;} .edition-note{padding:24px 22px;} }
 
 .i18n-es{display:none;}
 body.lang-es .i18n-fr{display:none;}
@@ -166,15 +86,8 @@ body.lang-es .i18n-es.block{display:block;}
 
 /* --- Micro-interactions & scroll-reveal (motion-safe) --- */
 .controls{transition:background-color .25s ease, box-shadow .25s ease, backdrop-filter .25s ease;}
-.controls.is-scrolled{background-color:rgba(243,237,226,.88); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 6px 18px rgba(43,38,33,.08);}
-.card{transition:transform .22s cubic-bezier(.25,.8,.25,1), box-shadow .22s cubic-bezier(.25,.8,.25,1), border-color .22s ease;}
-.chip{transition:background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;}
 .quicklinks a, .archive-arrow{background-image:linear-gradient(currentColor, currentColor); background-repeat:no-repeat; background-position:left 100%; background-size:0 1px; transition:background-size .2s ease;}
 .quicklinks a:hover, .archive-arrow:hover{background-size:100% 1px;}
-.carousel-dot{transition:background-color .15s ease, transform .15s ease, width .2s ease;}
-.carousel-dot:hover, .carousel-dot:focus-visible{transform:scale(1.3);}
-.carousel-arrow{transition:background-color .15s ease, transform .15s ease;}
-.carousel-arrow:hover, .carousel-arrow:focus-visible{transform:translateY(-50%) scale(1.08);}
 .newsletter-cta, .archive-cta{transition:transform .15s ease, background-color .15s ease, border-color .15s ease;}
 header.masthead, main{transition:opacity .15s ease;}
 body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
@@ -183,7 +96,7 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
   .reveal-init.reveal-in{opacity:1; transform:translateY(0);}
 }
 @media (prefers-reduced-motion: reduce){
-  .controls, .card, .chip, .quicklinks a, .archive-arrow, .carousel-dot, .carousel-arrow, header.masthead, main{transition:none !important;}
+  .controls, .quicklinks a, .archive-arrow, header.masthead, main{transition:none !important;}
 }
 
 </style>
@@ -201,128 +114,41 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
         <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma"><span class="lang-toggle-fr active">&#x1F1EB;&#x1F1F7; FR</span><span class="lang-toggle-sep">&middot;</span><span class="lang-toggle-es">&#x1F1EA;&#x1F1F8; ES</span></button>
       </div>
     </div>
-    <h1 class="title"><span><span class="i18n-fr">Le lendemain de Noël, les loteries d'Europe sortent leur carte créative</span><span class="i18n-es">El día después de Navidad, las loterías de Europa sacan su mejor carta creativa</span></span></h1>
-    <p class="subline"><span><span class="i18n-fr">25 – 27 décembre 2026 — Plus de 50 recherches ciblées sur les 8 thématiques, une seule actu passe le filtre strict des dates&nbsp;: un tour d'horizon des campagnes de Noël des marques de loterie et de paris en Europe, publié le jour de Noël par European Gaming.</span><span class="i18n-es">25 – 27 de diciembre de 2026 — Más de 50 búsquedas dirigidas a las 8 temáticas, pero solo una noticia supera el filtro estricto de fechas: un repaso de las campañas navideñas de las marcas de lotería y apuestas en Europa, publicado el día de Navidad por European Gaming.</span></span></p>
-    <p style="position:relative; margin:20px 0 0;"><a class="newsletter-cta" href="newsletter/veille-2026-12-27.html"><span><span class="i18n-fr">&#128231; Voir la newsletter de cette &eacute;dition &#8594;</span><span class="i18n-es">&#128231; Ver la newsletter de esta edici&oacute;n &#8594;</span></span></a></p>
+    <h1 class="title"><span><span class="i18n-fr">Entre deux fêtes, la presse marketing tourne au ralenti &mdash; pas à l'arrêt</span><span class="i18n-es">Entre fiestas, la prensa de marketing va a ritmo lento, pero no se detiene</span></span></h1>
+    <p class="subline"><span><span class="i18n-fr">27 – 29 décembre 2026 — Plus de 60 recherches ciblées sur les 8 thématiques, croisant presse espagnole, européenne et internationale&nbsp;: aucune actu dont la date de publication soit vérifiable dans cette fenêtre stricte n'a cette fois passé le filtre. La semaine entre Noël et le Jour de l'an reste l'un des creux les plus marqués de l'année pour la presse spécialisée branding &amp; marketing.</span><span class="i18n-es">27 – 29 de diciembre de 2026 — Más de 60 búsquedas dirigidas a las 8 temáticas, cruzando prensa española, europea e internacional: esta vez ninguna noticia con fecha de publicación verificable dentro de esta ventana estricta superó el filtro. La semana entre Navidad y Año Nuevo sigue siendo uno de los vacíos más marcados del año para la prensa especializada en branding y marketing.</span></span></p>
+    <p style="position:relative; margin:20px 0 0;"><a class="newsletter-cta" href="newsletter/veille-2026-12-29.html"><span><span class="i18n-fr">&#128231; Voir la newsletter de cette &eacute;dition &#8594;</span><span class="i18n-es">&#128231; Ver la newsletter de esta edici&oacute;n &#8594;</span></span></a></p>
     <div class="stats-row">
-<div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label"><span><span class="i18n-fr">actu valid&eacute;e</span><span class="i18n-es">noticia validada</span></span></span></div>
-<div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label"><span><span class="i18n-fr">source cit&eacute;e</span><span class="i18n-es">fuente citada</span></span></span></div>
-<div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-label"><span><span class="i18n-fr">requ&ecirc;tes de recherche</span><span class="i18n-es">b&uacute;squedas realizadas</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="0">0</span><span class="stat-label"><span><span class="i18n-fr">actu valid&eacute;e</span><span class="i18n-es">noticia validada</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="63">0</span><span class="stat-label"><span><span class="i18n-fr">requ&ecirc;tes de recherche</span><span class="i18n-es">b&uacute;squedas realizadas</span></span></span></div>
+<div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label"><span><span class="i18n-fr">th&eacute;matiques pass&eacute;es au crible</span><span class="i18n-es">tem&aacute;ticas examinadas</span></span></span></div>
     </div>
   </div>
 </header>
 <main class="wrap">
 
-  <div class="controls">
-    <div class="chips" id="chips">
-      <button class="chip active" data-filter="all" type="button"><span><span class="i18n-fr">Tout</span><span class="i18n-es">Todo</span></span></button><button class="chip" data-filter="marketing" type="button">&#128227; <span><span class="i18n-fr">Marketing</span><span class="i18n-es">Marketing</span></span></button>
-    </div>
-    <div class="search-wrap">
-      <input type="search" id="search-input" placeholder="Rechercher un mot-cl&eacute; (marque, th&egrave;me&hellip;)" aria-label="Rechercher">
-    </div>
-  </div>
+  <section>
+    <span class="quiet-badge reveal-init">&#127876; <span><span class="i18n-fr">Édition blanche &mdash; par rigueur, pas par manque d'effort</span><span class="i18n-es">Edición en blanco &mdash; por rigor, no por falta de esfuerzo</span></span></span>
 
-  <div class="edition-note">
-    <span class="note-label"><span><span class="i18n-fr">Note de transparence sur cette édition</span><span class="i18n-es">Nota de transparencia sobre esta edición</span></span></span>
-    <p><span><span class="i18n-fr">Plus de 50 requêtes ont croisé la presse espagnole (PuroMarketing, Marketing Directo, ReasonWhy, Marketing4eCommerce), européenne (RetailDetail, FashionUnited, SBC News) et internationale (The Drum, Marketing Dive, Adweek, BizBash, European Gaming) sur les 8 thématiques. Résultat&nbsp;: une seule actu dont la date de publication tombe vérifiablement entre le 25 et le 27 décembre 2026 — la période à cheval sur Noël reste, comme les deux éditions précédentes l'avaient montré, l'un des creux les plus marqués de l'année pour la presse spécialisée.</span><span class="i18n-es">Más de 50 búsquedas cruzaron la prensa española (PuroMarketing, Marketing Directo, ReasonWhy, Marketing4eCommerce), europea (RetailDetail, FashionUnited, SBC News) e internacional (The Drum, Marketing Dive, Adweek, BizBash, European Gaming) sobre las 8 temáticas. Resultado: solo una noticia cuya fecha de publicación cae de forma verificable entre el 25 y el 27 de diciembre de 2026 — el periodo a caballo de la Navidad sigue siendo, como ya mostraron las dos ediciones anteriores, uno de los vacíos más marcados del año para la prensa especializada.</span></span></p>
-    <p><span><span class="i18n-fr">Pistes sérieuses écartées faute de tomber dans la fenêtre&nbsp;: le lancement de la fausse marque «&nbsp;Smash Bros&nbsp;» par Oscar Mayer à Madrid (PuroMarketing, 22 décembre), le rebranding des supermarchés Carrefour en Roumanie sous le nom «&nbsp;ZECE&nbsp;» (22 décembre), l'ouverture du premier flagship new-yorkais de Von Dutch (autour du 18-19 décembre), et un tour d'horizon des campagnes de paris britanniques publié par SBC News le 24 décembre — un jour tout juste avant la fenêtre.</span><span class="i18n-es">Pistas serias descartadas por no caer dentro de la ventana: el lanzamiento de la marca ficticia «Smash Bros» de Oscar Mayer en Madrid (PuroMarketing, 22 de diciembre), el rebranding de los supermercados Carrefour en Rumanía bajo el nombre «ZECE» (22 de diciembre), la apertura de la primera flagship neoyorquina de Von Dutch (en torno al 18-19 de diciembre), y un repaso de las campañas de apuestas británicas publicado por SBC News el 24 de diciembre — justo un día antes de la ventana.</span></span></p>
-  </div>
+    <div class="edition-note reveal-init">
+      <span class="note-label"><span><span class="i18n-fr">Pourquoi cette édition est vide</span><span class="i18n-es">Por qué esta edición está vacía</span></span></span>
+      <p><span><span class="i18n-fr">Troisième édition blanche en cinq parutions&nbsp;: plus de 60 requêtes ciblées ont couvert les 8 thématiques (marketing, branding, tech, événements, expériences B2B et B2C, pop-up stores, idées d'activation) en croisant presse espagnole (MarketingDirecto, IPMARK, ReasonWhy, PuroMarketing, Merca2.0), européenne (RetailDetail, FashionUnited, Retail Times) et internationale (The Drum, Digiday, Marketing Dive, Adweek, BizBash, PR Newswire). Résultat&nbsp;: aucune actu dont la date de publication tombe de façon vérifiable entre le 27 et le 29 décembre 2026 — la semaine « morte » entre Noël et le Jour de l'an, où très peu de rédactions publient du contenu réellement nouveau.</span><span class="i18n-es">Tercera edición en blanco en cinco números: más de 60 búsquedas dirigidas cubrieron las 8 temáticas (marketing, branding, tecnología, eventos, experiencias B2B y B2C, tiendas pop-up, ideas de activación) cruzando prensa española (MarketingDirecto, IPMARK, ReasonWhy, PuroMarketing, Merca2.0), europea (RetailDetail, FashionUnited, Retail Times) e internacional (The Drum, Digiday, Marketing Dive, Adweek, BizBash, PR Newswire). Resultado: ninguna noticia con fecha de publicación verificable cae entre el 27 y el 29 de diciembre de 2026 — la semana "muerta" entre Navidad y Año Nuevo, en la que muy pocas redacciones publican contenido realmente nuevo.</span></span></p>
 
-  <section class="top5-section">
-    <h2 class="section-title top5-title"><span class="section-emoji">&#127942;</span><span><span class="i18n-fr">Top 1 &agrave; retenir</span><span class="i18n-es">Top 1 para recordar</span></span></h2>
-    <div class="top5-grid">
-<article class="card top5-hero" data-theme="marketing" data-search="european gaming christmas 2026 gambling lottery staatsloterij national lottery paddy power loteria navidad corazonada claudia winkleman" tabindex="0" role="button" aria-expanded="false" id="card-top1-marketing-0">
-<div class="card-media"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-media').classList.add('media-fallback')"><div class="fallback-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><path d="M8 13l2.5-3 2 2.5L16 9"/></svg></div><span class="badge"><span><span class="i18n-fr">Marketing</span><span class="i18n-es">Marketing</span></span> <span class="badge-emoji">&#128227;</span></span></div>
-  <div class="card-body">
-    <div class="card-title-row">
-      <h3 class="card-title"><span><span class="i18n-fr">Un pingouin, une ambassadrice en chef et un «&nbsp;Corazonada&nbsp;» : les loteries d'Europe sortent le grand jeu créatif</span><span class="i18n-es">Un pingüino, una embajadora en jefe y un «Corazonada»: las loterías de Europa sacan toda su artillería creativa</span></span></h3>
-      <span class="read-tag">4 min</span>
-    </div>
-    <p class="card-fact"><span><span class="i18n-fr">Le 25 décembre, le média spécialisé European Gaming a publié un tour d'horizon des campagnes de Noël des marques de loterie et de paris en Europe. Aux Pays-Bas, la Staatsloterij mise sur un pingouin égaré recueilli par un jeune homme pour son spot du Nouvel An&nbsp;; au Royaume-Uni, la National Lottery unifie pour la première fois tout son portefeuille sous une seule plateforme, «&nbsp;This Christmas It Could Be You&nbsp;», avec Claudia Winkleman en «&nbsp;Ambassadrice en chef&nbsp;»&nbsp;; Paddy Power mise sur l'humour avec une vidéo sur les entraîneurs de foot pendant les fêtes. La loterie de Noël espagnole est elle aussi citée, avec son spot «&nbsp;Corazonada&nbsp;» centré sur le partage.</span><span class="i18n-es">El 25 de diciembre, el medio especializado European Gaming publicó un repaso de las campañas navideñas de las marcas de lotería y apuestas en Europa. En los Países Bajos, la Staatsloterij apuesta por un pingüino perdido que un joven acoge en su anuncio de Fin de Año; en el Reino Unido, la National Lottery unifica por primera vez todo su porfolio bajo una sola plataforma, «This Christmas It Could Be You», con Claudia Winkleman como «Embajadora en jefe»; Paddy Power recurre al humor con un vídeo sobre los entrenadores de fútbol en vacaciones. También se cita la lotería de Navidad española, con su spot «Corazonada» centrado en compartir.</span></span></p>
-    <div class="card-more">
-      <p class="card-label"><span><span class="i18n-fr">Pourquoi ça compte</span><span class="i18n-es">Por qué importa</span></span></p>
-      <p class="card-why"><span><span class="i18n-fr">Ce tour d'horizon met côte à côte deux stratégies de marque opposées qui fonctionnent toutes les deux à Noël&nbsp;: l'unification (la National Lottery regroupe pour la première fois tous ses jeux sous une seule histoire et un seul visage) et la multiplication de micro-récits locaux et sentimentaux (le pingouin néerlandais, le «&nbsp;Corazonada&nbsp;» espagnol). Aucune des deux ne vend frontalement le produit&nbsp;: les deux cherchent à capter l'émotion avant le geste d'achat.</span><span class="i18n-es">Este repaso pone una al lado de la otra dos estrategias de marca opuestas que funcionan igual de bien en Navidad: la unificación (la National Lottery agrupa por primera vez todos sus juegos bajo una sola historia y un solo rostro) y la multiplicación de microrrelatos locales y sentimentales (el pingüino neerlandés, el «Corazonada» español). Ninguna de las dos vende el producto de forma directa: ambas buscan captar la emoción antes del gesto de compra.</span></span></p>
-      <p class="card-label"><span><span class="i18n-fr">Action concrète</span><span class="i18n-es">Acción concreta</span></span></p>
-      <p class="card-action">&#128161; <span><span class="i18n-fr">Avant de valider un brief de campagne de fin d'année pour un client multi-produits, trancher explicitement entre les deux logiques observées ici&nbsp;: une seule grande histoire fédératrice (si la marque a besoin de simplifier son image) ou plusieurs petits récits locaux et émotionnels (si elle a besoin de multiplier les points de contact affectifs) — et le dire noir sur blanc dans le brief plutôt que de laisser les deux cohabiter par défaut.</span><span class="i18n-es">Antes de validar un brief de campaña de fin de año para un cliente con varios productos, decidir explícitamente entre las dos lógicas observadas aquí: una sola gran historia unificadora (si la marca necesita simplificar su imagen) o varios microrrelatos locales y emocionales (si necesita multiplicar los puntos de contacto afectivos) — y dejarlo por escrito en el brief en lugar de que ambas convivan por defecto.</span></span></p>
-      <p class="card-source"><span><span class="i18n-fr">Source :</span><span class="i18n-es">Fuente:</span></span> <a href="https://europeangaming.eu/portal/latest-news/2026/12/25/220499/gambling-brands-christmas-campaigns-2026/" target="_blank" rel="noopener noreferrer">European Gaming &#8599;</a></p>
-<div class="social-pack" hidden>
-  <div class="social-pack-inner">
-    <p class="social-row"><strong>Titular</strong><br>Un pingüino, una embajadora de lujo y un «Corazonada»: así se pelean las loterías europeas por la Navidad</p><p class="social-row"><strong>Descripción</strong><br>El 25 de diciembre, European Gaming publicó un repaso de las campañas navideñas de las marcas de juego y lotería en Europa. La Staatsloterij holandesa apuesta por un pingüino perdido en su anuncio de Fin de Año, la National Lottery británica unifica por primera vez todo su porfolio bajo «This Christmas It Could Be You» con Claudia Winkleman de embajadora, y la lotería de Navidad española suma su spot «Corazonada» sobre compartir.</p><p class="social-row"><strong>Why it matters?</strong><br>Why it matters: en el mismo mes, una marca decide contarlo todo con una sola historia y otra decide contarlo todo con mil historias pequeñas. ¿Cuál de las dos estrategias recordará realmente la gente en enero?</p><p class="social-row"><strong>CC take</strong><br>CC TAKE: Lotteries don't sell luck at Christmas. They sell the one story that makes you feel chosen.</p><p class="social-row"><strong>Copy out + CTA</strong><br>Mientras unas marcas simplifican su discurso para parecer una sola voz, otras multiplican pequeñas historias para tocar más corazones. Si tuvieras que elegir una sola estrategia para la campaña de Navidad de un cliente el año que viene, ¿apostarías por una gran historia única o por varios microrrelatos locales?</p><p class="social-row"><strong>Consejo muy Armi</strong><br>Consejo muy Armi: cada Navidad reviso los anuncios de loterías de medio Europa, no por el juego en sí, sino porque son el mejor termómetro gratuito de qué storytelling emociona de verdad este año — y se lo cuento a mis clientes antes de que lo haga cualquier trend report de pago.</p>
-    <button class="social-copy-btn" type="button" data-pack="Titular\nUn pingüino, una embajadora de lujo y un «Corazonada»: así se pelean las loterías europeas por la Navidad\nDescripción\nEl 25 de diciembre, European Gaming publicó un repaso de las campañas navideñas de las marcas de juego y lotería en Europa. La Staatsloterij holandesa apuesta por un pingüino perdido en su anuncio de Fin de Año, la National Lottery británica unifica por primera vez todo su porfolio bajo «This Christmas It Could Be You» con Claudia Winkleman de embajadora, y la lotería de Navidad española suma su spot «Corazonada» sobre compartir.\nWhy it matters?\nWhy it matters: en el mismo mes, una marca decide contarlo todo con una sola historia y otra decide contarlo todo con mil historias pequeñas. ¿Cuál de las dos estrategias recordará realmente la gente en enero?\nCC take\nCC TAKE: Lotteries don't sell luck at Christmas. They sell the one story that makes you feel chosen.\nCopy out + CTA\nMientras unas marcas simplifican su discurso para parecer una sola voz, otras multiplican pequeñas historias para tocar más corazones. Si tuvieras que elegir una sola estrategia para la campaña de Navidad de un cliente el año que viene, ¿apostarías por una gran historia única o por varios microrrelatos locales?\nConsejo muy Armi\nConsejo muy Armi: cada Navidad reviso los anuncios de loterías de medio Europa, no por el juego en sí, sino porque son el mejor termómetro gratuito de qué storytelling emociona de verdad este año — y se lo cuento a mis clientes antes de que lo haga cualquier trend report de pago.">&#128203; <span><span class="i18n-fr">Copier</span><span class="i18n-es">Copiar</span></span></button>
-  </div>
-</div>
-    </div>
-    <div class="card-btn-row">
-      <button class="card-toggle" type="button" aria-hidden="true"><span class="card-toggle-label"><span><span class="i18n-fr">Voir plus</span><span class="i18n-es">Ver más</span></span></span> <span class="chevron">&#9662;</span></button>
-      <div class="card-btn-actions">
-        <button class="card-social-toggle" type="button"><span><span class="i18n-fr">&#128241; Copy réseaux</span><span class="i18n-es">&#128241; Copy redes</span></span></button>
-      </div>
-    </div>
-  </div>
-</article>
+      <p><span><span class="i18n-fr">Plusieurs pistes sérieuses ont été explorées puis écartées, faute de tomber dans la fenêtre&nbsp;:</span><span class="i18n-es">Se exploraron y descartaron varias pistas serias, por no caer dentro de la ventana:</span></span></p>
+      <ul>
+        <li><span><span class="i18n-fr">Stagwell a rendu achetable, via sa plateforme The Media Machine, le format publicitaire «&nbsp;Agent Ads&nbsp;» de la startup Mobian pour ses agences et ses clients — mais l'annonce date du 21 décembre&nbsp;;</span><span class="i18n-es">Stagwell hizo comprable, a través de su plataforma The Media Machine, el formato publicitario «Agent Ads» de la startup Mobian para sus agencias y clientes — pero el anuncio es del 21 de diciembre;</span></span></li>
+        <li><span><span class="i18n-fr">Oktopost a lancé deux agents IA préconfigurés pour les équipes marketing B2B, confirmé mais daté du 22 décembre&nbsp;;</span><span class="i18n-es">Oktopost lanzó dos agentes de IA preconfigurados para equipos de marketing B2B, confirmado pero fechado el 22 de diciembre;</span></span></li>
+        <li><span><span class="i18n-fr">Orangetheory Fitness a dévoilé sa plateforme de marque 2027 «&nbsp;No More Either/Or&nbsp;», qui conteste le dilemme cardio/force — annoncée le 21 décembre&nbsp;;</span><span class="i18n-es">Orangetheory Fitness presentó su plataforma de marca 2027 «No More Either/Or», que cuestiona el dilema cardio/fuerza — anunciada el 21 de diciembre;</span></span></li>
+        <li><span><span class="i18n-fr">côté agences espagnoles&nbsp;: Adsmurai a nommé Víctor Puig directeur général Espagne (15 décembre) et Dentsu Creative a nommé Javier Alvira directeur général stratégie à Madrid (10 décembre) — deux mouvements réels mais hors fenêtre&nbsp;;</span><span class="i18n-es">en el lado de las agencias españolas: Adsmurai nombró a Víctor Puig director general de España (15 de diciembre) y Dentsu Creative nombró a Javier Alvira director general de estrategia en Madrid (10 de diciembre) — dos movimientos reales pero fuera de la ventana;</span></span></li>
+        <li><span><span class="i18n-fr">McDonald's a lancé une Happy Meal collector «&nbsp;UNO x Anime&nbsp;» (Naruto, My Hero Academia, Spy x Family), confirmée par Merca2.0 mais datée du 15 décembre&nbsp;;</span><span class="i18n-es">McDonald's lanzó una Happy Meal coleccionable «UNO x Anime» (Naruto, My Hero Academia, Spy x Family), confirmada por Merca2.0 pero fechada el 15 de diciembre;</span></span></li>
+        <li><span><span class="i18n-fr">The Drum a publié son classement des «&nbsp;10 campagnes marketing les plus récompensées de 2026&nbsp;» (World Creative Rankings), daté du 18 décembre.</span><span class="i18n-es">The Drum publicó su ranking de las «10 campañas de marketing más premiadas de 2026» (World Creative Rankings), fechado el 18 de diciembre.</span></span></li>
+      </ul>
 
+      <p class="note-sources"><span><span class="i18n-fr">Plusieurs sites de presse spécialisée espagnole (MarketingDirecto, IPMARK, ReasonWhy, PuroMarketing) sont par ailleurs restés inaccessibles en lecture directe depuis cet environnement, ce qui a limité la vérification des dates à la lecture des extraits de recherche — sans jamais permettre d'inventer ou d'estimer une date non confirmée. Rendez-vous dans deux jours, le 31 décembre, pour une édition qui couvrira la toute fin d'année et, peut-être, les premières campagnes de janvier.</span><span class="i18n-es">Además, varios sitios de prensa especializada española (MarketingDirecto, IPMARK, ReasonWhy, PuroMarketing) permanecieron inaccesibles para lectura directa desde este entorno, lo que limitó la verificación de fechas a los fragmentos de búsqueda — sin inventar ni estimar nunca una fecha no confirmada. Nos vemos dentro de dos días, el 31 de diciembre, con una edición que cubrirá el mismísimo final de año y, quizá, las primeras campañas de enero.</span></span></p>
     </div>
   </section>
-
-  <section class="carousel-section">
-    <h2 class="section-title"><span class="section-emoji">&#127902;&#65039;</span><span><span class="i18n-fr">Le carrousel de la p&eacute;riode</span><span class="i18n-es">El carrusel del per&iacute;odo</span></span></h2>
-    <div class="carousel" id="carousel" tabindex="0" aria-roledescription="carrousel" aria-label="Actus marquantes de la p&eacute;riode">
-      <div class="carousel-track" id="carousel-track">
-<div class="carousel-slide" data-theme="marketing">
-          <div class="carousel-slide-media"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-fallback')"></div>
-          <div class="carousel-slide-content">
-            <span class="carousel-badge">&#128227; <span><span class="i18n-fr">Marketing</span><span class="i18n-es">Marketing</span></span></span>
-            <h3><span><span class="i18n-fr">Noël sous les projecteurs : loteries et paris sortent le grand jeu créatif</span><span class="i18n-es">Navidad bajo los focos: loterías y apuestas sacan toda su artillería creativa</span></span></h3>
-            <p><span><span class="i18n-fr">Un pingouin perdu, une ambassadrice en chef et un spot espagnol sur le partage.</span><span class="i18n-es">Un pingüino perdido, una embajadora en jefe y un spot español sobre compartir.</span></span></p>
-          </div>
-        </div>
-      </div>
-      <button class="carousel-arrow prev" type="button" aria-label="Pr&eacute;c&eacute;dent">&#8249;</button>
-      <button class="carousel-arrow next" type="button" aria-label="Suivant">&#8250;</button>
-      <div class="carousel-dots" id="carousel-dots"></div>
-    </div>
-  </section>
-
-  <section class="theme-section" id="theme-marketing">
-    <h2 class="section-title"><span class="section-emoji">&#128227;</span><span><span class="i18n-fr">Marketing</span><span class="i18n-es">Marketing</span></span></h2>
-    <div class="card-grid">
-<article class="card" data-theme="marketing" data-search="european gaming christmas 2026 gambling lottery staatsloterij national lottery paddy power loteria navidad corazonada claudia winkleman" tabindex="0" role="button" aria-expanded="false" id="card-marketing-0">
-<div class="card-media"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-media').classList.add('media-fallback')"><div class="fallback-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><path d="M8 13l2.5-3 2 2.5L16 9"/></svg></div><span class="badge"><span><span class="i18n-fr">Marketing</span><span class="i18n-es">Marketing</span></span> <span class="badge-emoji">&#128227;</span></span></div>
-  <div class="card-body">
-    <div class="card-title-row">
-      <h3 class="card-title"><span><span class="i18n-fr">Un pingouin, une ambassadrice en chef et un «&nbsp;Corazonada&nbsp;» : les loteries d'Europe sortent le grand jeu créatif</span><span class="i18n-es">Un pingüino, una embajadora en jefe y un «Corazonada»: las loterías de Europa sacan toda su artillería creativa</span></span></h3>
-      <span class="read-tag">4 min</span>
-    </div>
-    <p class="card-fact"><span><span class="i18n-fr">Le 25 décembre, le média spécialisé European Gaming a publié un tour d'horizon des campagnes de Noël des marques de loterie et de paris en Europe. Aux Pays-Bas, la Staatsloterij mise sur un pingouin égaré recueilli par un jeune homme pour son spot du Nouvel An&nbsp;; au Royaume-Uni, la National Lottery unifie pour la première fois tout son portefeuille sous une seule plateforme, «&nbsp;This Christmas It Could Be You&nbsp;», avec Claudia Winkleman en «&nbsp;Ambassadrice en chef&nbsp;»&nbsp;; Paddy Power mise sur l'humour avec une vidéo sur les entraîneurs de foot pendant les fêtes. La loterie de Noël espagnole est elle aussi citée, avec son spot «&nbsp;Corazonada&nbsp;» centré sur le partage.</span><span class="i18n-es">El 25 de diciembre, el medio especializado European Gaming publicó un repaso de las campañas navideñas de las marcas de lotería y apuestas en Europa. En los Países Bajos, la Staatsloterij apuesta por un pingüino perdido que un joven acoge en su anuncio de Fin de Año; en el Reino Unido, la National Lottery unifica por primera vez todo su porfolio bajo una sola plataforma, «This Christmas It Could Be You», con Claudia Winkleman como «Embajadora en jefe»; Paddy Power recurre al humor con un vídeo sobre los entrenadores de fútbol en vacaciones. También se cita la lotería de Navidad española, con su spot «Corazonada» centrado en compartir.</span></span></p>
-    <div class="card-more">
-      <p class="card-label"><span><span class="i18n-fr">Pourquoi ça compte</span><span class="i18n-es">Por qué importa</span></span></p>
-      <p class="card-why"><span><span class="i18n-fr">Ce tour d'horizon met côte à côte deux stratégies de marque opposées qui fonctionnent toutes les deux à Noël&nbsp;: l'unification (la National Lottery regroupe pour la première fois tous ses jeux sous une seule histoire et un seul visage) et la multiplication de micro-récits locaux et sentimentaux (le pingouin néerlandais, le «&nbsp;Corazonada&nbsp;» espagnol). Aucune des deux ne vend frontalement le produit&nbsp;: les deux cherchent à capter l'émotion avant le geste d'achat.</span><span class="i18n-es">Este repaso pone una al lado de la otra dos estrategias de marca opuestas que funcionan igual de bien en Navidad: la unificación (la National Lottery agrupa por primera vez todos sus juegos bajo una sola historia y un solo rostro) y la multiplicación de microrrelatos locales y sentimentales (el pingüino neerlandés, el «Corazonada» español). Ninguna de las dos vende el producto de forma directa: ambas buscan captar la emoción antes del gesto de compra.</span></span></p>
-      <p class="card-label"><span><span class="i18n-fr">Action concrète</span><span class="i18n-es">Acción concreta</span></span></p>
-      <p class="card-action">&#128161; <span><span class="i18n-fr">Avant de valider un brief de campagne de fin d'année pour un client multi-produits, trancher explicitement entre les deux logiques observées ici&nbsp;: une seule grande histoire fédératrice (si la marque a besoin de simplifier son image) ou plusieurs petits récits locaux et émotionnels (si elle a besoin de multiplier les points de contact affectifs) — et le dire noir sur blanc dans le brief plutôt que de laisser les deux cohabiter par défaut.</span><span class="i18n-es">Antes de validar un brief de campaña de fin de año para un cliente con varios productos, decidir explícitamente entre las dos lógicas observadas aquí: una sola gran historia unificadora (si la marca necesita simplificar su imagen) o varios microrrelatos locales y emocionales (si necesita multiplicar los puntos de contacto afectivos) — y dejarlo por escrito en el brief en lugar de que ambas convivan por defecto.</span></span></p>
-      <p class="card-source"><span><span class="i18n-fr">Source :</span><span class="i18n-es">Fuente:</span></span> <a href="https://europeangaming.eu/portal/latest-news/2026/12/25/220499/gambling-brands-christmas-campaigns-2026/" target="_blank" rel="noopener noreferrer">European Gaming &#8599;</a></p>
-<div class="social-pack" hidden>
-  <div class="social-pack-inner">
-    <p class="social-row"><strong>Titular</strong><br>Un pingüino, una embajadora de lujo y un «Corazonada»: así se pelean las loterías europeas por la Navidad</p><p class="social-row"><strong>Descripción</strong><br>El 25 de diciembre, European Gaming publicó un repaso de las campañas navideñas de las marcas de juego y lotería en Europa. La Staatsloterij holandesa apuesta por un pingüino perdido en su anuncio de Fin de Año, la National Lottery británica unifica por primera vez todo su porfolio bajo «This Christmas It Could Be You» con Claudia Winkleman de embajadora, y la lotería de Navidad española suma su spot «Corazonada» sobre compartir.</p><p class="social-row"><strong>Why it matters?</strong><br>Why it matters: en el mismo mes, una marca decide contarlo todo con una sola historia y otra decide contarlo todo con mil historias pequeñas. ¿Cuál de las dos estrategias recordará realmente la gente en enero?</p><p class="social-row"><strong>CC take</strong><br>CC TAKE: Lotteries don't sell luck at Christmas. They sell the one story that makes you feel chosen.</p><p class="social-row"><strong>Copy out + CTA</strong><br>Mientras unas marcas simplifican su discurso para parecer una sola voz, otras multiplican pequeñas historias para tocar más corazones. Si tuvieras que elegir una sola estrategia para la campaña de Navidad de un cliente el año que viene, ¿apostarías por una gran historia única o por varios microrrelatos locales?</p><p class="social-row"><strong>Consejo muy Armi</strong><br>Consejo muy Armi: cada Navidad reviso los anuncios de loterías de medio Europa, no por el juego en sí, sino porque son el mejor termómetro gratuito de qué storytelling emociona de verdad este año — y se lo cuento a mis clientes antes de que lo haga cualquier trend report de pago.</p>
-    <button class="social-copy-btn" type="button" data-pack="Titular\nUn pingüino, una embajadora de lujo y un «Corazonada»: así se pelean las loterías europeas por la Navidad\nDescripción\nEl 25 de diciembre, European Gaming publicó un repaso de las campañas navideñas de las marcas de juego y lotería en Europa. La Staatsloterij holandesa apuesta por un pingüino perdido en su anuncio de Fin de Año, la National Lottery británica unifica por primera vez todo su porfolio bajo «This Christmas It Could Be You» con Claudia Winkleman de embajadora, y la lotería de Navidad española suma su spot «Corazonada» sobre compartir.\nWhy it matters?\nWhy it matters: en el mismo mes, una marca decide contarlo todo con una sola historia y otra decide contarlo todo con mil historias pequeñas. ¿Cuál de las dos estrategias recordará realmente la gente en enero?\nCC take\nCC TAKE: Lotteries don't sell luck at Christmas. They sell the one story that makes you feel chosen.\nCopy out + CTA\nMientras unas marcas simplifican su discurso para parecer una sola voz, otras multiplican pequeñas historias para tocar más corazones. Si tuvieras que elegir una sola estrategia para la campaña de Navidad de un cliente el año que viene, ¿apostarías por una gran historia única o por varios microrrelatos locales?\nConsejo muy Armi\nConsejo muy Armi: cada Navidad reviso los anuncios de loterías de medio Europa, no por el juego en sí, sino porque son el mejor termómetro gratuito de qué storytelling emociona de verdad este año — y se lo cuento a mis clientes antes de que lo haga cualquier trend report de pago.">&#128203; <span><span class="i18n-fr">Copier</span><span class="i18n-es">Copiar</span></span></button>
-  </div>
-</div>
-    </div>
-    <div class="card-btn-row">
-      <button class="card-toggle" type="button" aria-hidden="true"><span class="card-toggle-label"><span><span class="i18n-fr">Voir plus</span><span class="i18n-es">Ver más</span></span></span> <span class="chevron">&#9662;</span></button>
-      <div class="card-btn-actions">
-        <button class="card-social-toggle" type="button"><span><span class="i18n-fr">&#128241; Copy réseaux</span><span class="i18n-es">&#128241; Copy redes</span></span></button>
-      </div>
-    </div>
-  </div>
-</article>
-
-    </div>
-  </section>
-
-  <p class="no-results" id="no-results" hidden><span><span class="i18n-fr">Aucun r&eacute;sultat pour cette recherche.</span><span class="i18n-es">Ning&uacute;n resultado para esta b&uacute;squeda.</span></span></p>
 
   <footer>
-    <p><span><span class="i18n-fr">Veille personnelle &mdash; branding, marketing, activation de marque. Espagne &amp; Europe. &Eacute;dition du 27 d&eacute;cembre 2026.</span><span class="i18n-es">Vigilancia personal &mdash; branding, marketing, activaci&oacute;n de marca. Espa&ntilde;a y Europa. Edici&oacute;n del 27 de diciembre de 2026.</span></span></p>
+    <p><span><span class="i18n-fr">Veille personnelle &mdash; branding, marketing, activation de marque. Espagne &amp; Europe. &Eacute;dition du 29 d&eacute;cembre 2026.</span><span class="i18n-es">Vigilancia personal &mdash; branding, marketing, activaci&oacute;n de marca. Espa&ntilde;a y Europa. Edici&oacute;n del 29 de diciembre de 2026.</span></span></p>
   </footer>
 </main>
 
@@ -360,159 +186,10 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
   }
   document.querySelectorAll('.stat-num[data-target]').forEach(function(el){ animateCount(el, 900); });
 
-  // ----- Chip filters + search -----
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-  var searchInput = document.getElementById('search-input');
-  var currentFilter = 'all';
-
-  function applyFilters(){
-    var q = searchInput ? searchInput.value.toLowerCase().trim() : '';
-    var visibleCount = 0;
-    cards.forEach(function(card){
-      var themeMatch = currentFilter === 'all' || card.getAttribute('data-theme') === currentFilter;
-      var textMatch = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
-      var show = themeMatch && textMatch;
-      card.hidden = !show;
-      if (show) visibleCount++;
-    });
-    document.querySelectorAll('.theme-section').forEach(function(section){
-      var visible = section.querySelectorAll('.card:not([hidden])').length;
-      section.style.display = visible === 0 ? 'none' : '';
-    });
-    var noResults = document.getElementById('no-results');
-    if (noResults) noResults.hidden = visibleCount !== 0;
-  }
-
-  chips.forEach(function(chip){
-    chip.addEventListener('click', function(){
-      chips.forEach(function(c){ c.classList.remove('active'); });
-      chip.classList.add('active');
-      currentFilter = chip.getAttribute('data-filter');
-      applyFilters();
-    });
-  });
-  if (searchInput) searchInput.addEventListener('input', applyFilters);
-
-  // ----- Card expand/collapse -----
-  cards.forEach(function(card){
-    function toggle(e){
-      if (e && e.target && e.target.closest('.card-social-toggle')) return;
-      if (e && e.target && e.target.closest('.social-pack')) return;
-      if (e && e.target && e.target.closest('a')) return;
-      var expanded = card.classList.toggle('expanded');
-      card.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    }
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', function(e){
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); }
-    });
-    var socialBtn = card.querySelector('.card-social-toggle');
-    var socialPack = card.querySelector('.social-pack');
-    if (socialBtn && socialPack) {
-      socialBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        socialPack.hidden = !socialPack.hidden;
-      });
-    }
-    var copyBtn = card.querySelector('.social-copy-btn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        var text = (copyBtn.getAttribute('data-pack') || '').replace(/\\n/g, '\n');
-        function done(ok){
-          copyBtn.classList.toggle('copied', ok);
-          setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1800);
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
-        } else {
-          try {
-            var ta = document.createElement('textarea');
-            ta.value = text; document.body.appendChild(ta); ta.select();
-            var ok = document.execCommand('copy');
-            document.body.removeChild(ta);
-            done(ok);
-          } catch(err){ done(false); }
-        }
-      });
-    }
-  });
-
-  // ----- Carousel -----
-  var track = document.getElementById('carousel-track');
-  var carousel = document.getElementById('carousel');
-  if (track && carousel) {
-    var slides = Array.prototype.slice.call(track.children);
-    var dotsWrap = document.getElementById('carousel-dots');
-    var current = 0;
-    var autoplayTimer = null;
-
-    slides.forEach(function(_, i){
-      var dot = document.createElement('button');
-      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', 'Slide ' + (i+1));
-      dot.addEventListener('click', function(){ goTo(i, true); });
-      if (dotsWrap) dotsWrap.appendChild(dot);
-    });
-    var dots = dotsWrap ? Array.prototype.slice.call(dotsWrap.children) : [];
-
-    function goTo(i, manual){
-      current = (i + slides.length) % slides.length;
-      track.style.transform = 'translateX(-' + (current * 100) + '%)';
-      dots.forEach(function(d, idx){ d.classList.toggle('active', idx === current); });
-      if (manual) restartAutoplay();
-    }
-    function next(){ goTo(current + 1); }
-    function prev(){ goTo(current - 1); }
-
-    var prevBtn = document.querySelector('.carousel-arrow.prev');
-    var nextBtn = document.querySelector('.carousel-arrow.next');
-    if (prevBtn) prevBtn.addEventListener('click', function(){ prev(); restartAutoplay(); });
-    if (nextBtn) nextBtn.addEventListener('click', function(){ next(); restartAutoplay(); });
-
-    carousel.addEventListener('keydown', function(e){
-      if (e.key === 'ArrowRight') { next(); restartAutoplay(); }
-      if (e.key === 'ArrowLeft') { prev(); restartAutoplay(); }
-    });
-
-    function startAutoplay(){
-      if (slides.length < 2) return;
-      autoplayTimer = setInterval(next, 5500);
-    }
-    function stopAutoplay(){ if (autoplayTimer) { clearInterval(autoplayTimer); autoplayTimer = null; } }
-    function restartAutoplay(){ stopAutoplay(); startAutoplay(); }
-
-    carousel.addEventListener('mouseenter', stopAutoplay);
-    carousel.addEventListener('mouseleave', startAutoplay);
-
-    var touchStartX = null;
-    carousel.addEventListener('touchstart', function(e){ touchStartX = e.changedTouches[0].clientX; }, {passive:true});
-    carousel.addEventListener('touchend', function(e){
-      if (touchStartX === null) return;
-      var dx = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); restartAutoplay(); }
-      touchStartX = null;
-    }, {passive:true});
-
-    startAutoplay();
-  }
-
   // ----- Scroll reveal (motion-safe) -----
   (function(){
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (!('IntersectionObserver' in window)) return;
-    var groups = Array.prototype.slice.call(document.querySelectorAll('.card-grid, .top5-grid'));
-    groups.forEach(function(group){
-      Array.prototype.slice.call(group.children).forEach(function(el, i){
-        el.classList.add('reveal-init');
-        el.style.transitionDelay = (i * 70) + 'ms';
-      });
-    });
-    Array.prototype.slice.call(document.querySelectorAll('.carousel-section, .quicklinks')).forEach(function(el){
-      el.classList.add('reveal-init');
-    });
     var observer = new IntersectionObserver(function(entries){
       entries.forEach(function(entry){
         if (entry.isIntersecting){
@@ -524,25 +201,10 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
     Array.prototype.slice.call(document.querySelectorAll('.reveal-init')).forEach(function(el){ observer.observe(el); });
   })();
 
-  // ----- Sticky header blur on scroll -----
-  (function(){
-    var controlsBar = document.querySelector('.controls');
-    if (!controlsBar) return;
-    function onControlsScroll(){
-      controlsBar.classList.toggle('is-scrolled', (window.scrollY || document.documentElement.scrollTop) > 8);
-    }
-    window.addEventListener('scroll', onControlsScroll, { passive: true });
-    onControlsScroll();
-  })();
-
   // ----- FR / ES language toggle -----
   var currentLang = 'fr';
   try { if (localStorage.getItem('veille-lang') === 'es') currentLang = 'es'; } catch(e){}
   var langToggleBtn = document.getElementById('lang-toggle');
-  var I18N_UI = {
-    fr: { searchPlaceholder: 'Rechercher un mot-clé (marque, thème…)' },
-    es: { searchPlaceholder: 'Buscar una palabra clave (marca, tema…)' }
-  };
   function applyLang(lang, save){
     currentLang = lang;
     document.body.classList.toggle('lang-es', lang === 'es');
@@ -552,7 +214,6 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
       if (frSpan) frSpan.classList.toggle('active', lang === 'fr');
       if (esSpan) esSpan.classList.toggle('active', lang === 'es');
     }
-    if (searchInput && I18N_UI[lang]) searchInput.setAttribute('placeholder', I18N_UI[lang].searchPlaceholder);
     if (save) { try { localStorage.setItem('veille-lang', lang); } catch(e){} }
   }
   function switchLang(lang, save){
@@ -570,8 +231,6 @@ body.lang-fade header.masthead, body.lang-fade main{opacity:.45;}
     });
   }
   applyLang(currentLang, false);
-
-  applyFilters();
 })();
 
 </script>
